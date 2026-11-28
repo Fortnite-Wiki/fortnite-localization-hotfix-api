@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-11-27T21:58:44+00:00",
-  "contentSha256": "e94dad64ec9381df02a3ee343fd5950caae534dc16953f33bbc73dc1abd0f9ca",
-  "count": 414,
+  "checkedAt": "2026-11-28T20:29:04+00:00",
+  "contentSha256": "124f43c97f4c156fb9dd55f17f52ae31eeb7108adf3ab17c641601f075e009cf",
+  "count": 420,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "f2192c9dcb4b45f57265070a1e3df506815068e8de4a8abb4391a687377dd6c5",
-      "uploaded": "2026-11-27T15:00:36.776Z",
-      "records": 414
+      "hash": "569289431d4a1d2c252941edd4f1797f408309c93e0ad569709d6b96409b8191",
+      "uploaded": "2026-11-28T20:23:24.759Z",
+      "records": 420
     }
   ],
   "replacements": [
@@ -127,6 +127,35 @@
         "vi": "Hình dán tùy chỉnh NASCAR Next Gen Chevrolet Camaro.",
         "zh-hans": "NASCAR Next Gen Chevrolet Camaro自定义涂装。",
         "zh-Hant": "NASCAR Next Gen Chevrolet Camaro 自訂貼花。"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "02C78EBC42469A3E178B8CBEC0B2F585",
+      "nativeCulture": "",
+      "nativeString": "PLACEHOLDER",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "عادت سلع القبطان الذهبية إلى الصناديق",
+        "en": "Captain's golden goods are back in Chests",
+        "de": "Die goldenen Güter des Captains sind wieder in Truhen",
+        "es": "Los artículos dorados del capitán vuelven a estar en cofres",
+        "es-419": "Los tesoros dorados del capitán volvieron a los cofres",
+        "fr": "Le butin doré du Capitaine est de retour dans les coffres",
+        "id": "Semua jarahan emas Kapten telah kembali ke dalam Peti",
+        "it": "I beni dorati del Capitano sono tornati nei forzieri",
+        "ja": "キャプテンの黄金の品が宝箱に復活",
+        "ko": "선장의 황금 물품이 상자에 돌아왔습니다",
+        "pl": "Kapitańskie złote dobra wracają do skrzyń",
+        "pt-BR": "Os tesouros dourados da Capitania voltaram aos Baús",
+        "ru": "Золотые сокровища Капитана вернулись в сундуки",
+        "th": "ไอเทมทองคำของกัปตันกลับมาอยู่ในหีบแล้ว",
+        "tr": "Kaptanın altın malları sandıklara geri döndü",
+        "vi": "Kho báu vàng kim của Thuyền Trưởng đã trở lại trong những chiếc Rương Báu",
+        "zh-Hans": "队长的黄金宝藏重回宝箱",
+        "zh-Hant": "船長的黃金寶藏已回歸寶箱"
       }
     },
     {
@@ -3142,6 +3171,35 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "4A26E54A446681F12DE2F196DCDBA538",
+      "nativeCulture": "",
+      "nativeString": "Blank",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "ملصق Mercedes-AMG G 63 'G-Wagon' مخصص.",
+        "en": "Mercedes-AMG G 63 'G-Wagon' custom decal.",
+        "de": "Mercedes-AMG G 63 ‚G-Wagon’, angepasster Aufkleber.",
+        "es": "Calcomanía personalizada del Mercedes-AMG G 63 'G-Wagon'.",
+        "es-419": "Calcomanía personalizada de Mercedes-AMG G 63 'G-Wagon'.",
+        "fr": "Un sticker personnalisé pour la Mercedes-AMG G 63 'G-Wagon'.",
+        "id": "Stiker kustom Mercedes-AMG G 63 'G-Wagon'.",
+        "it": "Adesivo personalizzato per Mercedes-AMG G 63 \"G-Wagon\".",
+        "ja": "Mercedes-AMG G 63 'G-Wagon'のカスタムデカール。",
+        "ko": "Mercedes-AMG G 63 'G-Wagon' 커스텀 데칼입니다.",
+        "pl": "Własny wzór karoserii Mercedes-AMG G 63 „G-Wagon”.",
+        "pt-BR": "Adesivo personalizado da Mercedes-AMG G 63 \"G-Wagon\".",
+        "ru": "Особая декаль Mercedes-AMG G 63 'G-Wagon'.",
+        "th": "ลายแต่งคัสตอม Mercedes-AMG G 63 'G-Wagon'",
+        "tr": "Mercedes-AMG G 63 \"G-Wagon\" özel çıkartması.",
+        "vi": "Hình dán tùy chỉnh Mercedes-AMG G 63 \"G-Wagon\".",
+        "zh-Hans": "Mercedes-AMG G 63 G-Wagon自定义涂装。",
+        "zh-Hant": "Mercedes-AMG G 63 'G-Wagon' 自訂貼花。"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "4A8837434A67015638E1AC8E192AE543",
       "nativeCulture": "",
       "nativeString": "Shirthead Stockpile",
@@ -4855,6 +4913,35 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "7CFD38EB43BF589AE27668B4EB02E6C5",
+      "nativeCulture": "",
+      "nativeString": "PLACEHOLDER",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "الأسبوع الذهبي",
+        "en": "GOLDEN WEEK",
+        "de": "GOLDENE WOCHE",
+        "es": "SEMANA DORADA",
+        "es-419": "SEMANA DORADA",
+        "fr": "SEMAINE EN OR",
+        "id": "PEKAN EMAS",
+        "it": "SETTIMANA D'ORO",
+        "ja": "黄金ウィーク",
+        "ko": "황금 위크",
+        "pl": "ZŁOTY TYDZIEŃ",
+        "pt-BR": "Semana Dourada",
+        "ru": "ЗОЛОТАЯ НЕДЕЛЯ",
+        "th": "โกลเด้นวีค",
+        "tr": "ALTIN HAFTA",
+        "vi": "TUẦN LỄ VÀNG KIM",
+        "zh-Hans": "黄金周",
+        "zh-Hant": "黃金週"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "7DF8F7584E4E3769603FF98293D96371",
       "nativeCulture": "",
       "nativeString": "Deploy a Zapper Trapper or Shield Bubble",
@@ -5935,6 +6022,35 @@
         "vi": "Hendrick Motorsport",
         "zh-hans": "Hendrick Motorsports",
         "zh-Hant": "Hendrick Motorsport"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "9B8E54944EDCF1E4D211E195982F260E",
+      "nativeCulture": "",
+      "nativeString": "Blank",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "طاقم اللاما الذهبية - أنيق",
+        "en": "Golden Llama Crew - Sleek",
+        "de": "Goldenes Lama-Team – Elegant",
+        "es": "Club de la llama dorada: elegante",
+        "es-419": "Club de la llama dorada: elegante",
+        "fr": "Équipe lama doré (élégant)",
+        "id": "Kru Llama Emas - Ramping",
+        "it": "Crew lama dorato (elegante)",
+        "ja": "ゴールデンラマのクルー - スリーク",
+        "ko": "황금 라마 크루 - 슬릭",
+        "pl": "Załoga Złotej Lamy – Elegancka",
+        "pt-BR": "Equipe da Lhama Dourada - Elegante",
+        "ru": "Золотой экипаж Ламы (обтекаемый)",
+        "th": "โกลเด้นลามะครูว์ - โฉบเฉี่ยว",
+        "tr": "Altın Lama Tayfası - Şık",
+        "vi": "Đội Đà Mã Vàng - Bóng Mượt",
+        "zh-Hans": "黄金羊驼队伍 - 流线",
+        "zh-Hant": "黃金駱馬車隊 - 流線"
       }
     },
     {
@@ -8818,6 +8934,35 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "D3E2DCCF453CCC0C14ED31B8EA3E601C",
+      "nativeCulture": "",
+      "nativeString": "Treasure Hours Active",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "الأسبوع الذهبي نشط",
+        "en": "Golden Week Active",
+        "de": "„Goldene Woche“ ist aktiv",
+        "es": "Semana dorada activa",
+        "es-419": "Semana dorada activa",
+        "fr": "Golden Week en cours",
+        "id": "Pekan Emas Aktif",
+        "it": "Settimana d'oro attiva",
+        "ja": "黄金ウィーク実施中",
+        "ko": "골든 위크 진행 중",
+        "pl": "Trwa Złoty Tydzień",
+        "pt-BR": "Semana Dourada Ativa",
+        "ru": "Золотая неделя продолжается",
+        "th": "เริ่มกิจกรรมโกลเด้นวีค",
+        "tr": "Altın Hafta Aktif",
+        "vi": "Tuần Lễ Vàng Đang Diễn Ra",
+        "zh-Hans": "黄金周已开启",
+        "zh-Hant": "黃金週進行中"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "D4FB2DA5482537672D739C80F5B73075",
       "nativeCulture": "",
       "nativeString": "Blank",
@@ -10357,6 +10502,35 @@
         "vi": "Nhận Buff Phản Sát Thương",
         "zh-Hans": "获得伤害反射增益",
         "zh-Hant": "獲得傷害反射增益"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "F45C736844A7B8CBF63C51BEB2DAC1EF",
+      "nativeCulture": "",
+      "nativeString": "PLACEHOLDER",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "ضعف غبار الأرواح ونقاط الخبرة",
+        "en": "2x Sprite Dust and XP",
+        "de": "2x Geisterstaub und Geister-EP",
+        "es": "Doble de polvo de espíritu y PE",
+        "es-419": "x2 de polvo de espíritus y PE",
+        "fr": "Poussière spirituelle et EXP x2",
+        "id": "2x Debu dan XP Sprite",
+        "it": "2x polvere di spiritello e PE",
+        "ja": "精霊ダストと精霊XPが2倍",
+        "ko": "정령 가루 및 XP 2배",
+        "pl": "2x duszkowy pyłek i PD",
+        "pt-BR": "2x mais Poeira Elemental e EXP",
+        "ru": "Вдвое больше пыли духов и очков опыта",
+        "th": "ละอองสไปรต์และ XP 2 เท่า",
+        "tr": "2 kat Büyücük Tozu ve TP",
+        "vi": "2x Bụi Tinh Linh và XP",
+        "zh-Hans": "2倍精灵晶尘和经验值",
+        "zh-Hant": "2 倍精靈之塵和經驗值"
       }
     },
     {
