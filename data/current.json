@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-12-01T09:29:09+00:00",
-  "contentSha256": "8621d428c79d84dbb6d1642815160ae69ce44c9df653e2bd26e25f3e46bdee69",
+  "checkedAt": "2026-12-03T09:04:56+00:00",
+  "contentSha256": "5b967967f6d8aedd8678e649939db6acbf78d065af5ed9b110e59538e1c7d667",
   "count": 422,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "ecc340f7fef25554513fb24493b34598df1238df21791864c12f2ac2d2f914fb",
-      "uploaded": "2026-11-30T21:52:34.939Z",
+      "hash": "6c33c7539b836ade429b5569754a150b5a191adc063289fc03603323d8fdfe2d",
+      "uploaded": "2026-12-02T14:01:33.607Z",
       "records": 422
     }
   ],
@@ -10569,24 +10569,24 @@
       "nativeString": "PLACEHOLDER",
       "isMinimalPatch": false,
       "localizedStrings": {
-        "ar": "ضعف غبار الأرواح ونقاط الخبرة",
-        "en": "2x Sprite Dust and XP",
-        "de": "2x Geisterstaub und Geister-EP",
-        "es": "Doble de polvo de espíritu y PE",
-        "es-419": "x2 de polvo de espíritus y PE",
-        "fr": "Poussière spirituelle et EXP x2",
-        "id": "2x Debu dan XP Sprite",
-        "it": "2x polvere di spiritello e PE",
-        "ja": "精霊ダストと精霊XPが2倍",
-        "ko": "정령 가루 및 XP 2배",
-        "pl": "2x duszkowy pyłek i PD",
-        "pt-BR": "2x mais Poeira Elemental e EXP",
-        "ru": "Вдвое больше пыли духов и очков опыта",
-        "th": "ละอองสไปรต์และ XP 2 เท่า",
-        "tr": "2 kat Büyücük Tozu ve TP",
-        "vi": "2x Bụi Tinh Linh và XP",
-        "zh-Hans": "2倍精灵晶尘和经验值",
-        "zh-Hant": "2 倍精靈之塵和經驗值"
+        "ar": "الأرواح المحظوظة المعززة",
+        "en": "Boosted Fortune Sprites",
+        "de": "Erhöhte Chance auf Fortune-Geister",
+        "es": "Espíritus de la fortuna potenciados",
+        "es-419": "Espíritus afortunados potenciados",
+        "fr": "Esprits chanceux boostés",
+        "id": "Peningkatan Sprite Beruntung",
+        "it": "Spiritelli fortunati potenziati",
+        "ja": "フォーチュンの精霊の出現率アップ",
+        "ko": "부스트된 포춘 정령",
+        "pl": "Wzmocniony Duszek Fortuny",
+        "pt-BR": "Elementais Valiosos turbinados",
+        "ru": "Больше удачливых духов",
+        "th": "บูสต์สไปรต์ฟอร์จูน",
+        "tr": "Güçlendirilmiş Şanslı Büyücükler",
+        "vi": "Tinh Linh Vận May Cường Hóa",
+        "zh-Hans": "好运精灵概率提升",
+        "zh-Hant": "幸運精靈出現機率提升"
       }
     },
     {
