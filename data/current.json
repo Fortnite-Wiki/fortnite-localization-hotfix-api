@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-12-03T09:04:56+00:00",
-  "contentSha256": "5b967967f6d8aedd8678e649939db6acbf78d065af5ed9b110e59538e1c7d667",
+  "checkedAt": "2026-12-04T06:57:47+00:00",
+  "contentSha256": "d514b8bafe35d3dcbadb860e9462051d7d186f00c2a8d4e0ad3dac8b3e4e1d84",
   "count": 422,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "6c33c7539b836ade429b5569754a150b5a191adc063289fc03603323d8fdfe2d",
-      "uploaded": "2026-12-02T14:01:33.607Z",
+      "hash": "6a0e306e36acb76871502366f94c84494d1471764ae19b959fd3f17bd7b611da",
+      "uploaded": "2026-12-03T14:00:48.670Z",
       "records": 422
     }
   ],
@@ -10569,24 +10569,24 @@
       "nativeString": "PLACEHOLDER",
       "isMinimalPatch": false,
       "localizedStrings": {
-        "ar": "الأرواح المحظوظة المعززة",
-        "en": "Boosted Fortune Sprites",
-        "de": "Erhöhte Chance auf Fortune-Geister",
-        "es": "Espíritus de la fortuna potenciados",
-        "es-419": "Espíritus afortunados potenciados",
-        "fr": "Esprits chanceux boostés",
-        "id": "Peningkatan Sprite Beruntung",
-        "it": "Spiritelli fortunati potenziati",
-        "ja": "フォーチュンの精霊の出現率アップ",
-        "ko": "부스트된 포춘 정령",
-        "pl": "Wzmocniony Duszek Fortuny",
-        "pt-BR": "Elementais Valiosos turbinados",
-        "ru": "Больше удачливых духов",
-        "th": "บูสต์สไปรต์ฟอร์จูน",
-        "tr": "Güçlendirilmiş Şanslı Büyücükler",
-        "vi": "Tinh Linh Vận May Cường Hóa",
-        "zh-Hans": "好运精灵概率提升",
-        "zh-Hant": "幸運精靈出現機率提升"
+        "ar": "أرواح شريرة معززة",
+        "en": "Boosted Cursed Sprites",
+        "de": "Erhöhte Chance auf verfluchte Geister",
+        "es": "Espíritus malditos potenciados",
+        "es-419": "Espíritus malditos potenciados",
+        "fr": "Esprits maudits boostés",
+        "id": "Sprite Terkutuk Ditingkatkan",
+        "it": "Spiritelli maledetti potenziati",
+        "ja": "呪われた精霊の出現率アップ",
+        "ko": "저주받은 정령 확률 증가",
+        "pl": "Wzmocnione Przeklęte Duszki",
+        "pt-BR": "Elementais Amaldiçoados turbinados",
+        "ru": "Повышенный шанс получения проклятых духов",
+        "th": "บูสต์สไปรต์ต้องสาป",
+        "tr": "Güçlendirilmiş Lanetli Büyücükler",
+        "vi": "Tinh Linh Nguyền Rủa Cường Hóa",
+        "zh-Hans": "诅咒精灵概率提升",
+        "zh-Hant": "詛咒精靈出現機率提升"
       }
     },
     {
