@@ -1,40 +1,11 @@
 {
-  "checkedAt": "2026-12-04T06:57:47+00:00",
+  "checkedAt": "2026-12-04T15:45:02+00:00",
   "baseline": false,
   "changeCount": 1,
   "changes": [
     {
       "type": "modified",
       "previous": {
-        "sourceFile": "DefaultGame.ini",
-        "category": "Game",
-        "namespace": "",
-        "key": "F45C736844A7B8CBF63C51BEB2DAC1EF",
-        "nativeCulture": "",
-        "nativeString": "PLACEHOLDER",
-        "isMinimalPatch": false,
-        "localizedStrings": {
-          "ar": "الأرواح المحظوظة المعززة",
-          "en": "Boosted Fortune Sprites",
-          "de": "Erhöhte Chance auf Fortune-Geister",
-          "es": "Espíritus de la fortuna potenciados",
-          "es-419": "Espíritus afortunados potenciados",
-          "fr": "Esprits chanceux boostés",
-          "id": "Peningkatan Sprite Beruntung",
-          "it": "Spiritelli fortunati potenziati",
-          "ja": "フォーチュンの精霊の出現率アップ",
-          "ko": "부스트된 포춘 정령",
-          "pl": "Wzmocniony Duszek Fortuny",
-          "pt-BR": "Elementais Valiosos turbinados",
-          "ru": "Больше удачливых духов",
-          "th": "บูสต์สไปรต์ฟอร์จูน",
-          "tr": "Güçlendirilmiş Şanslı Büyücükler",
-          "vi": "Tinh Linh Vận May Cường Hóa",
-          "zh-Hans": "好运精灵概率提升",
-          "zh-Hant": "幸運精靈出現機率提升"
-        }
-      },
-      "current": {
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
@@ -61,6 +32,35 @@
           "vi": "Tinh Linh Nguyền Rủa Cường Hóa",
           "zh-Hans": "诅咒精灵概率提升",
           "zh-Hant": "詛咒精靈出現機率提升"
+        }
+      },
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "F45C736844A7B8CBF63C51BEB2DAC1EF",
+        "nativeCulture": "",
+        "nativeString": "PLACEHOLDER",
+        "isMinimalPatch": false,
+        "localizedStrings": {
+          "ar": "متغيرات أرواح ذهبية مُعززة!",
+          "en": "Gold Sprite Variants Boosted!",
+          "de": "Gold-Geistervarianten erscheinen häufiger!",
+          "es": "¡Probabilidades de encontrar variantes de espíritu dorado aumentadas!",
+          "es-419": "¡Variantes de espíritus dorados potenciadas!",
+          "fr": "Variantes d'esprits dorés boostées !",
+          "id": "Varian Sprite Emas Ditingkatkan!",
+          "it": "Varianti di spiritelli dorati potenziate!",
+          "ja": "ゴールドの精霊の異種の出現率が上昇中！ ",
+          "ko": "골드 정령 변종 부스트됨!",
+          "pl": "Zwiększono szanse na złote warianty Duszków!",
+          "pt-BR": "Variantes de Elementais Dourados Impulsionadas!",
+          "ru": "Встречайте ещё больше золотых духов!",
+          "th": "บูสต์สไปรต์รูปแบบสีทอง!",
+          "tr": "Altın Büyücük Çeşitlerinin Oranları Artırıldı!",
+          "vi": "Các Biến Thể Tinh Linh Vàng Được Cường Hóa!",
+          "zh-Hans": "黄金精灵变体已获得增益！",
+          "zh-Hant": "黃金精靈變體出現機率提升！"
         }
       }
     }

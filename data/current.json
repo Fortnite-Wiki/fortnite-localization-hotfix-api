@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-12-04T06:57:47+00:00",
-  "contentSha256": "d514b8bafe35d3dcbadb860e9462051d7d186f00c2a8d4e0ad3dac8b3e4e1d84",
+  "checkedAt": "2026-12-04T15:45:02+00:00",
+  "contentSha256": "788298b9cbdf311240c4606aa2a4003930d35794fe11df1fcdd9a5f5396682b0",
   "count": 422,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "6a0e306e36acb76871502366f94c84494d1471764ae19b959fd3f17bd7b611da",
-      "uploaded": "2026-12-03T14:00:48.670Z",
+      "hash": "eb445312bf39f39c7331743b3d4ecde5089ff47030f308edef12b7dd3f7edfc1",
+      "uploaded": "2026-12-04T14:00:23.996Z",
       "records": 422
     }
   ],
@@ -10569,24 +10569,24 @@
       "nativeString": "PLACEHOLDER",
       "isMinimalPatch": false,
       "localizedStrings": {
-        "ar": "أرواح شريرة معززة",
-        "en": "Boosted Cursed Sprites",
-        "de": "Erhöhte Chance auf verfluchte Geister",
-        "es": "Espíritus malditos potenciados",
-        "es-419": "Espíritus malditos potenciados",
-        "fr": "Esprits maudits boostés",
-        "id": "Sprite Terkutuk Ditingkatkan",
-        "it": "Spiritelli maledetti potenziati",
-        "ja": "呪われた精霊の出現率アップ",
-        "ko": "저주받은 정령 확률 증가",
-        "pl": "Wzmocnione Przeklęte Duszki",
-        "pt-BR": "Elementais Amaldiçoados turbinados",
-        "ru": "Повышенный шанс получения проклятых духов",
-        "th": "บูสต์สไปรต์ต้องสาป",
-        "tr": "Güçlendirilmiş Lanetli Büyücükler",
-        "vi": "Tinh Linh Nguyền Rủa Cường Hóa",
-        "zh-Hans": "诅咒精灵概率提升",
-        "zh-Hant": "詛咒精靈出現機率提升"
+        "ar": "متغيرات أرواح ذهبية مُعززة!",
+        "en": "Gold Sprite Variants Boosted!",
+        "de": "Gold-Geistervarianten erscheinen häufiger!",
+        "es": "¡Probabilidades de encontrar variantes de espíritu dorado aumentadas!",
+        "es-419": "¡Variantes de espíritus dorados potenciadas!",
+        "fr": "Variantes d'esprits dorés boostées !",
+        "id": "Varian Sprite Emas Ditingkatkan!",
+        "it": "Varianti di spiritelli dorati potenziate!",
+        "ja": "ゴールドの精霊の異種の出現率が上昇中！ ",
+        "ko": "골드 정령 변종 부스트됨!",
+        "pl": "Zwiększono szanse na złote warianty Duszków!",
+        "pt-BR": "Variantes de Elementais Dourados Impulsionadas!",
+        "ru": "Встречайте ещё больше золотых духов!",
+        "th": "บูสต์สไปรต์รูปแบบสีทอง!",
+        "tr": "Altın Büyücük Çeşitlerinin Oranları Artırıldı!",
+        "vi": "Các Biến Thể Tinh Linh Vàng Được Cường Hóa!",
+        "zh-Hans": "黄金精灵变体已获得增益！",
+        "zh-Hant": "黃金精靈變體出現機率提升！"
       }
     },
     {
