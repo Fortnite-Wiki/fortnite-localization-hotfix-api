@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-12-04T22:45:38+00:00",
-  "contentSha256": "5476b4c2b841b27d6f54d4beb4bcff6e3174c6f8f6301cc3ed618bd9e8255ec6",
+  "checkedAt": "2026-12-05T03:53:20+00:00",
+  "contentSha256": "aa5da415e952f496b99bcd859f7573358475fd741c2265e59b01c10e60d0d352",
   "count": 424,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "e17c7a6ace53e8079a645c173a52733ad8417727f64a830f788926aaaac5368d",
-      "uploaded": "2026-12-04T20:41:57.996Z",
+      "hash": "1809cae9b1491d010e45f37a1dd343789c3e3f294a5a72bef82e9b8307f8e0fe",
+      "uploaded": "2026-12-05T02:05:30.047Z",
       "records": 424
     }
   ],
@@ -10627,24 +10627,24 @@
       "nativeString": "PLACEHOLDER",
       "isMinimalPatch": false,
       "localizedStrings": {
-        "ar": "متغيرات أرواح ذهبية مُعززة!",
-        "en": "Gold Sprite Variants Boosted!",
-        "de": "Gold-Geistervarianten erscheinen häufiger!",
-        "es": "¡Probabilidades de encontrar variantes de espíritu dorado aumentadas!",
-        "es-419": "¡Variantes de espíritus dorados potenciadas!",
-        "fr": "Variantes d'esprits dorés boostées !",
-        "id": "Varian Sprite Emas Ditingkatkan!",
-        "it": "Varianti di spiritelli dorati potenziate!",
-        "ja": "ゴールドの精霊の異種の出現率が上昇中！ ",
-        "ko": "골드 정령 변종 부스트됨!",
-        "pl": "Zwiększono szanse na złote warianty Duszków!",
-        "pt-BR": "Variantes de Elementais Dourados Impulsionadas!",
-        "ru": "Встречайте ещё больше золотых духов!",
-        "th": "บูสต์สไปรต์รูปแบบสีทอง!",
-        "tr": "Altın Büyücük Çeşitlerinin Oranları Artırıldı!",
-        "vi": "Các Biến Thể Tinh Linh Vàng Được Cường Hóa!",
-        "zh-Hans": "黄金精灵变体已获得增益！",
-        "zh-Hant": "黃金精靈變體出現機率提升！"
+        "ar": "ضعف غبار الأرواح ونقاط الخبرة",
+        "en": "2x Sprite Dust and XP",
+        "de": "2x Geisterstaub und Geister-EP",
+        "es": "Doble de polvo de espíritu y PE",
+        "es-419": "x2 de polvo de espíritus y PE",
+        "fr": "Poussière spirituelle et EXP x2",
+        "id": "2x Debu dan XP Sprite",
+        "it": "2x polvere di spiritello e PE",
+        "ja": "精霊ダストと精霊XPが2倍",
+        "ko": "정령 가루 및 XP 2배",
+        "pl": "2x duszkowy pyłek i PD",
+        "pt-BR": "2x mais Poeira Elemental e EXP",
+        "ru": "Вдвое больше пыли духов и очков опыта",
+        "th": "ละอองสไปรต์และ XP 2 เท่า",
+        "tr": "2 kat Büyücük Tozu ve TP",
+        "vi": "2x Bụi Tinh Linh và XP",
+        "zh-Hans": "2倍精灵晶尘和经验值",
+        "zh-Hant": "2 倍精靈之塵和經驗值"
       }
     },
     {
