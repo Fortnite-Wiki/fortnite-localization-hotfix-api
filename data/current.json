@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-12-06T10:21:08+00:00",
-  "contentSha256": "3154d2549856edd7e45c8836bd9df2d146194bf0de1e24aa5e7f53dc44fbc19b",
-  "count": 616,
+  "checkedAt": "2026-12-06T18:47:02+00:00",
+  "contentSha256": "6146ebd02c2bcba47a8b2865aa2881379ec30b4277244f549ebb79bb0d376a05",
+  "count": 618,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "86d4c303a9d4dc77a2491744cc59df0eca63f35446166241ea40ca98df2e976b",
-      "uploaded": "2026-12-06T03:52:06.124Z",
-      "records": 616
+      "hash": "18fff32d939a63455d35fccb16897d4462a5b43a4591793b4feb695ded812e68",
+      "uploaded": "2026-12-06T13:59:38.921Z",
+      "records": 618
     }
   ],
   "replacements": [
@@ -1684,6 +1684,35 @@
         "vi": "Phần Thưởng Sắp Ra Mắt!",
         "zh-hans": "奖励即将上线！",
         "zh-Hant": "獎勵即將推出！"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "2C879BB3402C4CAC3587F08115756C68",
+      "nativeCulture": "",
+      "nativeString": "Set_05",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "أوسادا بيكورا",
+        "en": "Usada Pekora",
+        "de": "Usada Pekora",
+        "es": "Usada Pekora",
+        "es-419": "Usada Pekora",
+        "fr": "Usada Pekora",
+        "id": "Usada Pekora",
+        "it": "Usada Pekora",
+        "ja": "兎田ぺこら",
+        "ko": "우사다 페코라",
+        "pl": "Usada Pekora",
+        "pt-BR": "Usada Pekora",
+        "ru": "Пэкора Усада",
+        "th": "อุซาดะ เปโกร่า",
+        "tr": "Usada Pekora",
+        "vi": "Usada Pekora",
+        "zh-Hans": "兔田佩克拉",
+        "zh-Hant": "兔田佩克拉"
       }
     },
     {
@@ -9408,6 +9437,35 @@
         "vi": "TheBurntPeanut",
         "zh-hans": "TheBurntPeanut",
         "zh-Hant": "TheBurntPeanut"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "EBFA3E384DEF20F6980A5DB2FD911B7D",
+      "nativeCulture": "",
+      "nativeString": "Set_04",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "شيراكامي فوبوكي",
+        "en": "Shirakami Fubuki",
+        "de": "Shirakami Fubuki",
+        "es": "Shirakami Fubuki",
+        "es-419": "Shirakami Fubuki",
+        "fr": "Shirakami Fubuki",
+        "id": "Shirakami Fubuki",
+        "it": "Shirakami Fubuki",
+        "ja": "白上フブキ",
+        "ko": "시라카미 후부키",
+        "pl": "Shirakami Fubuki",
+        "pt-BR": "Shirakami Fubuki",
+        "ru": "Фубуки Сираками",
+        "th": "ชิราคามิ ฟุบุกิ",
+        "tr": "Shirakami Fubuki",
+        "vi": "Shirakami Fubuki",
+        "zh-Hans": "白上吹雪",
+        "zh-Hant": "白上吹雪"
       }
     },
     {
