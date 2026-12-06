@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-12-06T02:10:00+00:00",
-  "contentSha256": "e73dc5d5438c7146f67a2f2696ee2a28e26cf62859212cc6d69ea193a44a058f",
+  "checkedAt": "2026-12-06T10:21:08+00:00",
+  "contentSha256": "3154d2549856edd7e45c8836bd9df2d146194bf0de1e24aa5e7f53dc44fbc19b",
   "count": 616,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "b1017fef408a2615f1cee4263bfca44189fd181a311fd1a477916860490babcf",
-      "uploaded": "2026-12-06T02:01:55.346Z",
+      "hash": "86d4c303a9d4dc77a2491744cc59df0eca63f35446166241ea40ca98df2e976b",
+      "uploaded": "2026-12-06T03:52:06.124Z",
       "records": 616
     }
   ],
@@ -6047,7 +6047,7 @@
       "namespace": "",
       "key": "A37D7E944FE82BC9F590A8968AB9432B",
       "nativeCulture": "",
-      "nativeString": "TBD",
+      "nativeString": "tbd",
       "isMinimalPatch": false,
       "localizedStrings": {
         "ar": "Jimmy Thomas",
