@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-12-05T20:57:26+00:00",
-  "contentSha256": "07e3f8800862af07fdb5a15ec6a9dcb501c1df64e29041054ed828d316d2b0cc",
-  "count": 615,
+  "checkedAt": "2026-12-06T02:10:00+00:00",
+  "contentSha256": "e73dc5d5438c7146f67a2f2696ee2a28e26cf62859212cc6d69ea193a44a058f",
+  "count": 616,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "3db0e50e1889a209c8f816a3ccc78463809a19630b167876532800127c5dd6b9",
-      "uploaded": "2026-12-05T20:06:48.799Z",
-      "records": 615
+      "hash": "b1017fef408a2615f1cee4263bfca44189fd181a311fd1a477916860490babcf",
+      "uploaded": "2026-12-06T02:01:55.346Z",
+      "records": 616
     }
   ],
   "replacements": [
@@ -10303,6 +10303,35 @@
         "vi": "CHỌN TRANG PHỤC",
         "zh-Hans": "选择皮肤",
         "zh-Hant": "選擇造型"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "Megadex_TitleName",
+      "nativeCulture": "",
+      "nativeString": "Spritebook",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "مجموعة الأرواح",
+        "en": "Spritedeck",
+        "de": "Geisterdeck",
+        "es": "Diario de espíritus",
+        "es-419": "Diario de espíritus",
+        "fr": "Codex des esprits",
+        "id": "Spritedeck",
+        "it": "Raccolta spiritelli",
+        "ja": "精霊デッキ",
+        "ko": "정령 덱",
+        "pl": "Duszkarium",
+        "pt-BR": "Elementário",
+        "ru": "Картотека духов",
+        "th": "สไปรท์เด็ค",
+        "tr": "Büyücük Destesi",
+        "vi": "Sàn Đấu Tinh Linh",
+        "zh-Hans": "精灵卡组",
+        "zh-Hant": "萬靈名錄"
       }
     },
     {
