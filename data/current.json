@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-12-06T18:47:02+00:00",
-  "contentSha256": "6146ebd02c2bcba47a8b2865aa2881379ec30b4277244f549ebb79bb0d376a05",
-  "count": 618,
+  "checkedAt": "2026-12-07T22:43:22+00:00",
+  "contentSha256": "31f76eae2a7b1f830d318ab801b1cbcab1d007e7fb3c63ffdd71113657a2b804",
+  "count": 625,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "18fff32d939a63455d35fccb16897d4462a5b43a4591793b4feb695ded812e68",
-      "uploaded": "2026-12-06T13:59:38.921Z",
-      "records": 618
+      "hash": "049ee3403000e5908dbb0acb26577ab07927c4fe97583049a715074da9678920",
+      "uploaded": "2026-12-07T18:52:13.022Z",
+      "records": 625
     }
   ],
   "replacements": [
@@ -309,6 +309,18 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "0606243DF96485549FAFBF19F9648554",
+      "nativeCulture": "",
+      "nativeString": "Sing out your big, big, big news.",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "es-419": "Canta las buenas noticias a todo pulmón."
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "065AF0EE4EC6335326478282246D60B4",
       "nativeCulture": "",
       "nativeString": "Save Loadout",
@@ -562,6 +574,18 @@
         "vi": "Hủy",
         "zh-Hans": "取消",
         "zh-Hant": "取消"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "0CBC1E284545116EBF0B4CAAC37F2FBF",
+      "nativeCulture": "",
+      "nativeString": "Let your voice ring out across Pekoland.",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "es-419": "Que tu voz llegue a todo Pekolandia."
       }
     },
     {
@@ -2265,6 +2289,18 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "4290C82DF96485549FAFBF19F9648554",
+      "nativeCulture": "",
+      "nativeString": "Let your voice ring out across Pekoland.",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "es-419": "Que tu voz llegue a todo Pekolandia."
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "42CD796E43DD3D084A5A8B8BE0FC4342",
       "nativeCulture": "",
       "nativeString": "Save {0}",
@@ -2476,6 +2512,18 @@
       "isMinimalPatch": true,
       "localizedStrings": {
         "id": "Bongkar peti di Alun-Alun Kota Springfield atau Wastu Burns"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "481B0EDF49F7CEE6145C69B7095039BE",
+      "nativeCulture": "",
+      "nativeString": "Let your voice ring out across Pekoland.",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "es-419": "Que tu voz llegue a todo Pekolandia."
       }
     },
     {
@@ -4644,6 +4692,18 @@
         "vi": "Giày Sục Cá Voi Xanh",
         "zh-Hans": "鲸鱼先生拖鞋",
         "zh-Hant": "鯨魚先生拖鞋"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "8150F07FF96485549FAFBF19F9648554",
+      "nativeCulture": "",
+      "nativeString": "Sing out your big, big, big news.",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "es-419": "Canta las buenas noticias a todo pulmón."
       }
     },
     {
@@ -7698,6 +7758,35 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "C934B1F4A896ED58FE3B126CF9648554",
+      "nativeCulture": "",
+      "nativeString": "For the Wall! For Barrier Bay! Art by KRoc.",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "من أجل الجدار! من أجل خليج الحاجز! من إبداع Kenneth Rocafort.",
+        "en": "For the Wall! For Barrier Bay! Art by Kenneth Rocafort.",
+        "de": "Für die Wand! Für Barrier Bay! Illustration von Kenneth Rocafort.",
+        "es": "¡Por El muro! ¡Por Bahía Barrera! Ilustración de Kenneth Rocafort.",
+        "es-419": "¡Por El muro! ¡Por Bahía Barrera! Ilustración de Kenneth Rocafort.",
+        "fr": "Pour le mur ! Pour la Baie enclavée ! Illustration par Kenneth Rocafort.",
+        "id": "Demi Tembok! Demi Teluk Penghalang! Karya Seni Kenneth Rocafort.",
+        "it": "Per le mura! Per Baia Barriera! Illustrazione di Kenneth Rocafort.",
+        "ja": "ウォールのために！バリアー・ベイのために！ Kenneth Rocafortによるアート。",
+        "ko": "벽을 위하여! 배리어 베이를 위하여! 아트 제작자: Kenneth Rocafort",
+        "pl": "Za Mur! Za Zamurską Zatokę! Stworzone przez: Kenneth Rocafort.",
+        "pt-BR": "Pelo Muro! Pela Baía Barreira! Arte por Kenneth Rocafort.",
+        "ru": "За стену! За Барьерную бухту! Автор: Kenneth Rocafort.",
+        "th": "เพื่อกำแพง! แด่แบร์ริเออร์เบย์! ภาพโดย Kenneth Rocafort",
+        "tr": "Duvar İçin! Bariyer Koyu için! Kenneth Rocafort'un eseri.",
+        "vi": "Vì Bức Tường! Vì Bờ Biển Bấp Bênh! Tác Phẩm Của Kenneth Rocafort.",
+        "zh-Hans": "为了高墙！为了屏障湾！美术：Kenneth Rocafort。",
+        "zh-Hant": "守衛高牆！為了壁壘灣！Kenneth Rocafort 繪製。"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "C9B97A1E45EC6E6C78B3B9B5C305EF48",
       "nativeCulture": "",
       "nativeString": "Gummy Llama Sprite",
@@ -8439,6 +8528,18 @@
       "isMinimalPatch": true,
       "localizedStrings": {
         "pt-BR": "Lhama de Biscoito de Gengibre"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "D8AE27E0F96485549FAFBF19F9648554",
+      "nativeCulture": "",
+      "nativeString": "Sing out your big, big, big news.",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "es-419": "Canta las buenas noticias a todo pulmón."
       }
     },
     {

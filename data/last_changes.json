@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-06T18:47:02+00:00",
+  "checkedAt": "2026-12-07T22:43:22+00:00",
   "baseline": false,
-  "changeCount": 2,
+  "changeCount": 7,
   "changes": [
     {
       "type": "added",
@@ -9,29 +9,12 @@
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "2C879BB3402C4CAC3587F08115756C68",
+        "key": "0606243DF96485549FAFBF19F9648554",
         "nativeCulture": "",
-        "nativeString": "Set_05",
-        "isMinimalPatch": false,
+        "nativeString": "Sing out your big, big, big news.",
+        "isMinimalPatch": true,
         "localizedStrings": {
-          "ar": "أوسادا بيكورا",
-          "en": "Usada Pekora",
-          "de": "Usada Pekora",
-          "es": "Usada Pekora",
-          "es-419": "Usada Pekora",
-          "fr": "Usada Pekora",
-          "id": "Usada Pekora",
-          "it": "Usada Pekora",
-          "ja": "兎田ぺこら",
-          "ko": "우사다 페코라",
-          "pl": "Usada Pekora",
-          "pt-BR": "Usada Pekora",
-          "ru": "Пэкора Усада",
-          "th": "อุซาดะ เปโกร่า",
-          "tr": "Usada Pekora",
-          "vi": "Usada Pekora",
-          "zh-Hans": "兔田佩克拉",
-          "zh-Hant": "兔田佩克拉"
+          "es-419": "Canta las buenas noticias a todo pulmón."
         }
       }
     },
@@ -41,29 +24,104 @@
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "EBFA3E384DEF20F6980A5DB2FD911B7D",
+        "key": "0CBC1E284545116EBF0B4CAAC37F2FBF",
         "nativeCulture": "",
-        "nativeString": "Set_04",
+        "nativeString": "Let your voice ring out across Pekoland.",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "es-419": "Que tu voz llegue a todo Pekolandia."
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "4290C82DF96485549FAFBF19F9648554",
+        "nativeCulture": "",
+        "nativeString": "Let your voice ring out across Pekoland.",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "es-419": "Que tu voz llegue a todo Pekolandia."
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "481B0EDF49F7CEE6145C69B7095039BE",
+        "nativeCulture": "",
+        "nativeString": "Let your voice ring out across Pekoland.",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "es-419": "Que tu voz llegue a todo Pekolandia."
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "8150F07FF96485549FAFBF19F9648554",
+        "nativeCulture": "",
+        "nativeString": "Sing out your big, big, big news.",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "es-419": "Canta las buenas noticias a todo pulmón."
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "C934B1F4A896ED58FE3B126CF9648554",
+        "nativeCulture": "",
+        "nativeString": "For the Wall! For Barrier Bay! Art by KRoc.",
         "isMinimalPatch": false,
         "localizedStrings": {
-          "ar": "شيراكامي فوبوكي",
-          "en": "Shirakami Fubuki",
-          "de": "Shirakami Fubuki",
-          "es": "Shirakami Fubuki",
-          "es-419": "Shirakami Fubuki",
-          "fr": "Shirakami Fubuki",
-          "id": "Shirakami Fubuki",
-          "it": "Shirakami Fubuki",
-          "ja": "白上フブキ",
-          "ko": "시라카미 후부키",
-          "pl": "Shirakami Fubuki",
-          "pt-BR": "Shirakami Fubuki",
-          "ru": "Фубуки Сираками",
-          "th": "ชิราคามิ ฟุบุกิ",
-          "tr": "Shirakami Fubuki",
-          "vi": "Shirakami Fubuki",
-          "zh-Hans": "白上吹雪",
-          "zh-Hant": "白上吹雪"
+          "ar": "من أجل الجدار! من أجل خليج الحاجز! من إبداع Kenneth Rocafort.",
+          "en": "For the Wall! For Barrier Bay! Art by Kenneth Rocafort.",
+          "de": "Für die Wand! Für Barrier Bay! Illustration von Kenneth Rocafort.",
+          "es": "¡Por El muro! ¡Por Bahía Barrera! Ilustración de Kenneth Rocafort.",
+          "es-419": "¡Por El muro! ¡Por Bahía Barrera! Ilustración de Kenneth Rocafort.",
+          "fr": "Pour le mur ! Pour la Baie enclavée ! Illustration par Kenneth Rocafort.",
+          "id": "Demi Tembok! Demi Teluk Penghalang! Karya Seni Kenneth Rocafort.",
+          "it": "Per le mura! Per Baia Barriera! Illustrazione di Kenneth Rocafort.",
+          "ja": "ウォールのために！バリアー・ベイのために！ Kenneth Rocafortによるアート。",
+          "ko": "벽을 위하여! 배리어 베이를 위하여! 아트 제작자: Kenneth Rocafort",
+          "pl": "Za Mur! Za Zamurską Zatokę! Stworzone przez: Kenneth Rocafort.",
+          "pt-BR": "Pelo Muro! Pela Baía Barreira! Arte por Kenneth Rocafort.",
+          "ru": "За стену! За Барьерную бухту! Автор: Kenneth Rocafort.",
+          "th": "เพื่อกำแพง! แด่แบร์ริเออร์เบย์! ภาพโดย Kenneth Rocafort",
+          "tr": "Duvar İçin! Bariyer Koyu için! Kenneth Rocafort'un eseri.",
+          "vi": "Vì Bức Tường! Vì Bờ Biển Bấp Bênh! Tác Phẩm Của Kenneth Rocafort.",
+          "zh-Hans": "为了高墙！为了屏障湾！美术：Kenneth Rocafort。",
+          "zh-Hant": "守衛高牆！為了壁壘灣！Kenneth Rocafort 繪製。"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "D8AE27E0F96485549FAFBF19F9648554",
+        "nativeCulture": "",
+        "nativeString": "Sing out your big, big, big news.",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "es-419": "Canta las buenas noticias a todo pulmón."
         }
       }
     }
