@@ -1,127 +1,73 @@
 {
-  "checkedAt": "2026-12-07T22:43:22+00:00",
+  "checkedAt": "2026-12-08T19:57:43+00:00",
   "baseline": false,
-  "changeCount": 7,
+  "changeCount": 2,
   "changes": [
     {
-      "type": "added",
+      "type": "modified",
+      "previous": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "549064B74E31519E4A149B8FA1EC09FB",
+        "nativeCulture": "",
+        "nativeString": "You’ll immediately claim <Strong>{rewards} {rewards}|plural(one=reward,other=rewards)</>",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "fr": "Vous recevrez immédiatement <Strong>{rewards} {rewards}|plural(one=récompense,other=récompenses,many=récompenses)</>",
+          "th": "คุณจะได้รับ <Strong>{rewards} {rewards}|plural(one=รางวัล,other=รางวัล)</>ทันที"
+        }
+      },
       "current": {
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "0606243DF96485549FAFBF19F9648554",
+        "key": "549064B74E31519E4A149B8FA1EC09FB",
         "nativeCulture": "",
-        "nativeString": "Sing out your big, big, big news.",
+        "nativeString": "You’ll immediately claim <Strong>{rewards} {rewards}|plural(one=reward,other=rewards)</>",
         "isMinimalPatch": true,
         "localizedStrings": {
-          "es-419": "Canta las buenas noticias a todo pulmón."
+          "ar": "ستحصل فورًا على <Strong>{rewards} {rewards}|plural(one=من المكافآت,other=من المكافآت)</>",
+          "es": "Obtendrás <Strong>{rewards} {rewards}|plural(one=recompensa,other=recompensas)</> inmediatamente",
+          "es-419": "Obtendrás inmediatamente <Strong>{rewards} {rewards}|plural(one=recompensa,other=recompensas)</>",
+          "fr": "Vous recevrez immédiatement <Strong>{rewards} {rewards}|plural(one=récompense,other=récompenses,many=récompenses)</>",
+          "ko": "<Strong>보상 {rewards}개</>를 즉시 획득합니다",
+          "ru": "Вы сразу получите <Strong>{rewards} {rewards}|plural(one=награду,few=награды,many=наград,other=награды)</>",
+          "th": "คุณจะได้รับ <Strong>{rewards} {rewards}|plural(one=รางวัล,other=รางวัล)</>ทันที",
+          "tr": "Hemen <Strong>{rewards} {rewards}|plural(one=reward,other=rewards)</> alacaksın",
+          "vi": "Bạn sẽ nhận ngay <Strong>{rewards} phần thưởng</>",
+          "zh-Hans": "你将立即领取<Strong>{rewards}个奖励</>",
+          "zh-Hant": "你將立即領取 <Strong>{rewards} 項獎勵</>"
         }
       }
     },
     {
-      "type": "added",
-      "current": {
+      "type": "modified",
+      "previous": {
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "0CBC1E284545116EBF0B4CAAC37F2FBF",
+        "key": "66FC00ED4892C71870B13C988279748B",
         "nativeCulture": "",
-        "nativeString": "Let your voice ring out across Pekoland.",
+        "nativeString": "You’ll buy <Strong>{levels} {levels}|plural(one=level,other=levels)</> and immediately claim <Strong>{rewards} {rewards}|plural(one=reward,other=rewards)</>",
         "isMinimalPatch": true,
         "localizedStrings": {
-          "es-419": "Que tu voz llegue a todo Pekolandia."
+          "ja": "<Strong>{levels}レベル</>を購入し、<Strong>{rewards}個の報酬</>を即座に獲得しよう"
         }
-      }
-    },
-    {
-      "type": "added",
+      },
       "current": {
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "4290C82DF96485549FAFBF19F9648554",
+        "key": "66FC00ED4892C71870B13C988279748B",
         "nativeCulture": "",
-        "nativeString": "Let your voice ring out across Pekoland.",
+        "nativeString": "You’ll buy <Strong>{levels} {levels}|plural(one=level,other=levels)</> and immediately claim <Strong>{rewards} {rewards}|plural(one=reward,other=rewards)</>",
         "isMinimalPatch": true,
         "localizedStrings": {
-          "es-419": "Que tu voz llegue a todo Pekolandia."
-        }
-      }
-    },
-    {
-      "type": "added",
-      "current": {
-        "sourceFile": "DefaultGame.ini",
-        "category": "Game",
-        "namespace": "",
-        "key": "481B0EDF49F7CEE6145C69B7095039BE",
-        "nativeCulture": "",
-        "nativeString": "Let your voice ring out across Pekoland.",
-        "isMinimalPatch": true,
-        "localizedStrings": {
-          "es-419": "Que tu voz llegue a todo Pekolandia."
-        }
-      }
-    },
-    {
-      "type": "added",
-      "current": {
-        "sourceFile": "DefaultGame.ini",
-        "category": "Game",
-        "namespace": "",
-        "key": "8150F07FF96485549FAFBF19F9648554",
-        "nativeCulture": "",
-        "nativeString": "Sing out your big, big, big news.",
-        "isMinimalPatch": true,
-        "localizedStrings": {
-          "es-419": "Canta las buenas noticias a todo pulmón."
-        }
-      }
-    },
-    {
-      "type": "added",
-      "current": {
-        "sourceFile": "DefaultGame.ini",
-        "category": "Game",
-        "namespace": "",
-        "key": "C934B1F4A896ED58FE3B126CF9648554",
-        "nativeCulture": "",
-        "nativeString": "For the Wall! For Barrier Bay! Art by KRoc.",
-        "isMinimalPatch": false,
-        "localizedStrings": {
-          "ar": "من أجل الجدار! من أجل خليج الحاجز! من إبداع Kenneth Rocafort.",
-          "en": "For the Wall! For Barrier Bay! Art by Kenneth Rocafort.",
-          "de": "Für die Wand! Für Barrier Bay! Illustration von Kenneth Rocafort.",
-          "es": "¡Por El muro! ¡Por Bahía Barrera! Ilustración de Kenneth Rocafort.",
-          "es-419": "¡Por El muro! ¡Por Bahía Barrera! Ilustración de Kenneth Rocafort.",
-          "fr": "Pour le mur ! Pour la Baie enclavée ! Illustration par Kenneth Rocafort.",
-          "id": "Demi Tembok! Demi Teluk Penghalang! Karya Seni Kenneth Rocafort.",
-          "it": "Per le mura! Per Baia Barriera! Illustrazione di Kenneth Rocafort.",
-          "ja": "ウォールのために！バリアー・ベイのために！ Kenneth Rocafortによるアート。",
-          "ko": "벽을 위하여! 배리어 베이를 위하여! 아트 제작자: Kenneth Rocafort",
-          "pl": "Za Mur! Za Zamurską Zatokę! Stworzone przez: Kenneth Rocafort.",
-          "pt-BR": "Pelo Muro! Pela Baía Barreira! Arte por Kenneth Rocafort.",
-          "ru": "За стену! За Барьерную бухту! Автор: Kenneth Rocafort.",
-          "th": "เพื่อกำแพง! แด่แบร์ริเออร์เบย์! ภาพโดย Kenneth Rocafort",
-          "tr": "Duvar İçin! Bariyer Koyu için! Kenneth Rocafort'un eseri.",
-          "vi": "Vì Bức Tường! Vì Bờ Biển Bấp Bênh! Tác Phẩm Của Kenneth Rocafort.",
-          "zh-Hans": "为了高墙！为了屏障湾！美术：Kenneth Rocafort。",
-          "zh-Hant": "守衛高牆！為了壁壘灣！Kenneth Rocafort 繪製。"
-        }
-      }
-    },
-    {
-      "type": "added",
-      "current": {
-        "sourceFile": "DefaultGame.ini",
-        "category": "Game",
-        "namespace": "",
-        "key": "D8AE27E0F96485549FAFBF19F9648554",
-        "nativeCulture": "",
-        "nativeString": "Sing out your big, big, big news.",
-        "isMinimalPatch": true,
-        "localizedStrings": {
-          "es-419": "Canta las buenas noticias a todo pulmón."
+          "ar": "ستشتري <Strong>{levels} {levels}|plural(one=من المستويات,other=من المستويات)</> وتحصل فورًا على <Strong>{rewards} {rewards}|plural(one=من المكافآت,other=من المكافآت)</>",
+          "es": "Con la compra de <Strong>{levels} {levels}|plural(one=nivel,other=niveles)</> obtendrás <Strong>{rewards} {rewards}|plural(one=recompensa,other=recompensas)</> inmediatamente.",
+          "ko": "<Strong>{levels}레벨</>을 구매하고 <Strong>보상 {rewards}개</>를 즉시 획득합니다",
+          "zh-Hans": "你将购买<Strong>{levels}级</>并立即领取<Strong>{rewards}个奖励</>"
         }
       }
     }

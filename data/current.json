@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-12-07T22:43:22+00:00",
-  "contentSha256": "31f76eae2a7b1f830d318ab801b1cbcab1d007e7fb3c63ffdd71113657a2b804",
+  "checkedAt": "2026-12-08T19:57:43+00:00",
+  "contentSha256": "a5ae0782db02aea2739527981688c6095f4f1c1525b84b8bf183034c183b3ab1",
   "count": 625,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "049ee3403000e5908dbb0acb26577ab07927c4fe97583049a715074da9678920",
-      "uploaded": "2026-12-07T18:52:13.022Z",
+      "hash": "4d052df81655112111191394dd06668ed1452d492ec288ed13ed1fb1eb593255",
+      "uploaded": "2026-12-08T19:32:56.369Z",
       "records": 625
     }
   ],
@@ -3007,8 +3007,17 @@
       "nativeString": "You’ll immediately claim <Strong>{rewards} {rewards}|plural(one=reward,other=rewards)</>",
       "isMinimalPatch": true,
       "localizedStrings": {
+        "ar": "ستحصل فورًا على <Strong>{rewards} {rewards}|plural(one=من المكافآت,other=من المكافآت)</>",
+        "es": "Obtendrás <Strong>{rewards} {rewards}|plural(one=recompensa,other=recompensas)</> inmediatamente",
+        "es-419": "Obtendrás inmediatamente <Strong>{rewards} {rewards}|plural(one=recompensa,other=recompensas)</>",
         "fr": "Vous recevrez immédiatement <Strong>{rewards} {rewards}|plural(one=récompense,other=récompenses,many=récompenses)</>",
-        "th": "คุณจะได้รับ <Strong>{rewards} {rewards}|plural(one=รางวัล,other=รางวัล)</>ทันที"
+        "ko": "<Strong>보상 {rewards}개</>를 즉시 획득합니다",
+        "ru": "Вы сразу получите <Strong>{rewards} {rewards}|plural(one=награду,few=награды,many=наград,other=награды)</>",
+        "th": "คุณจะได้รับ <Strong>{rewards} {rewards}|plural(one=รางวัล,other=รางวัล)</>ทันที",
+        "tr": "Hemen <Strong>{rewards} {rewards}|plural(one=reward,other=rewards)</> alacaksın",
+        "vi": "Bạn sẽ nhận ngay <Strong>{rewards} phần thưởng</>",
+        "zh-Hans": "你将立即领取<Strong>{rewards}个奖励</>",
+        "zh-Hant": "你將立即領取 <Strong>{rewards} 項獎勵</>"
       }
     },
     {
@@ -3608,7 +3617,10 @@
       "nativeString": "You’ll buy <Strong>{levels} {levels}|plural(one=level,other=levels)</> and immediately claim <Strong>{rewards} {rewards}|plural(one=reward,other=rewards)</>",
       "isMinimalPatch": true,
       "localizedStrings": {
-        "ja": "<Strong>{levels}レベル</>を購入し、<Strong>{rewards}個の報酬</>を即座に獲得しよう"
+        "ar": "ستشتري <Strong>{levels} {levels}|plural(one=من المستويات,other=من المستويات)</> وتحصل فورًا على <Strong>{rewards} {rewards}|plural(one=من المكافآت,other=من المكافآت)</>",
+        "es": "Con la compra de <Strong>{levels} {levels}|plural(one=nivel,other=niveles)</> obtendrás <Strong>{rewards} {rewards}|plural(one=recompensa,other=recompensas)</> inmediatamente.",
+        "ko": "<Strong>{levels}레벨</>을 구매하고 <Strong>보상 {rewards}개</>를 즉시 획득합니다",
+        "zh-Hans": "你将购买<Strong>{levels}级</>并立即领取<Strong>{rewards}个奖励</>"
       }
     },
     {
