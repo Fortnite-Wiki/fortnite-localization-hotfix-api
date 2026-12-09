@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-12-08T19:57:43+00:00",
-  "contentSha256": "a5ae0782db02aea2739527981688c6095f4f1c1525b84b8bf183034c183b3ab1",
-  "count": 625,
+  "checkedAt": "2026-12-09T18:24:48+00:00",
+  "contentSha256": "cfa71dc3b7633b9ed2fbb724c0e96e5bac52b375f3827646cc43bcc58e336315",
+  "count": 637,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "4d052df81655112111191394dd06668ed1452d492ec288ed13ed1fb1eb593255",
-      "uploaded": "2026-12-08T19:32:56.369Z",
-      "records": 625
+      "hash": "8d275c81130857efa3e54d25fac7e7fdca94f83b0431a6fc3b5eef5ff699211a",
+      "uploaded": "2026-12-09T14:35:28.877Z",
+      "records": 637
     }
   ],
   "replacements": [
@@ -268,6 +268,19 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "0558A2B64AE8D0B9FF65B5AB3E3BA53E",
+      "nativeCulture": "",
+      "nativeString": "Shakira",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "ko": "Shakira",
+        "ru": "Shakira"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "057909524D1EE5C52054618E6C5B93E3",
       "nativeCulture": "",
       "nativeString": "Close",
@@ -452,6 +465,18 @@
         "vi": "Đóng",
         "zh-Hans": "关闭",
         "zh-Hant": "關閉"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "0AC38B1341EA15A71E079EAA87D0059F",
+      "nativeCulture": "",
+      "nativeString": "ISABEL",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "ko": "ISABEL"
       }
     },
     {
@@ -1422,6 +1447,19 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "1D73876C46E0B097812DE2A2113D296C",
+      "nativeCulture": "",
+      "nativeString": "She Wolf Shakira (reactive)",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "ko": "She Wolf Shakira(반응형)",
+        "ru": "She Wolf Shakira (меняет внешний вид)"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "1F2E88D4420ED81FB58AE2A6DBEC71B9",
       "nativeCulture": "",
       "nativeString": "Infinite",
@@ -1940,6 +1978,19 @@
         "es": "Red púrpura",
         "es-419": "Red púrpura",
         "pt-BR": "Feitiço Roxo"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "34703D5043D279EE6AE963BDA2BD3A34",
+      "nativeCulture": "",
+      "nativeString": "Shakira",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "ko": "Shakira",
+        "ru": "Shakira"
       }
     },
     {
@@ -2554,6 +2605,18 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "4928CD294655FA061355D086CCD5CBDA",
+      "nativeCulture": "",
+      "nativeString": "BigHeads",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "ko": "BigHeads"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "49436C964306F9FE4618618469A66397",
       "nativeCulture": "",
       "nativeString": "Nobody touches the Sprites while she's around, y'hear?",
@@ -3093,6 +3156,19 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "55848F514EEA4297E24560B0C48269B2",
+      "nativeCulture": "",
+      "nativeString": "She Wolf Shakira",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "ko": "She Wolf Shakira",
+        "ru": "She Wolf Shakira"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "55A22C6965DE133138E4F1319BB1FDFE",
       "nativeCulture": "",
       "nativeString": "Crooked Cast Iron Furnace",
@@ -3128,6 +3204,19 @@
         "vi": "Xứng danh kinh điển. Hình dán tùy chỉnh NASCAR Next Gen Chevrolet Camaro.",
         "zh-hans": "之所以叫经典是有原因的。NASCAR Next Gen Chevrolet Camaro自定义涂装。",
         "zh-Hant": "所謂經典，無可超越。NASCAR Next Gen Chevrolet Camaro 自訂貼花。"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "55EE841540FF5F0F1981BA9AADD5887A",
+      "nativeCulture": "",
+      "nativeString": "Shakira Sparkle",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "ko": "Shakira 스파클",
+        "ru": "Shakira Sparkle"
       }
     },
     {
@@ -3208,6 +3297,19 @@
         "vi": "TIÊU ĐỀ",
         "zh-Hans": "标题",
         "zh-Hant": "標題"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "5CECF25243A7217F76FE359D64E4F302",
+      "nativeCulture": "",
+      "nativeString": "Shakira",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "ko": "Shakira",
+        "ru": "Shakira"
       }
     },
     {
@@ -6779,12 +6881,38 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "B0A98B6B42030971480622900EEBCCF9",
+      "nativeCulture": "",
+      "nativeString": "The Spirit of Shakira",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "ko": "Shakira의 정신",
+        "ru": "Дух Shakira"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "B12CAFA44E24C2BAA53A5DA50CD5CAC8",
       "nativeCulture": "",
       "nativeString": "Excommunicado!",
       "isMinimalPatch": true,
       "localizedStrings": {
         "fr": "Carte membre !"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "B1D3B93045133BBD1F7CAA832B969A90",
+      "nativeCulture": "",
+      "nativeString": "Shakira's Intuition",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "ko": "Shakira의 직감",
+        "ru": "Интуиция Shakira"
       }
     },
     {
@@ -7626,6 +7754,19 @@
         "vi": "Trang Bị",
         "zh-Hans": "装备",
         "zh-Hant": "裝備"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "C5D17A1246C6675CB4525D9EFFB593CA",
+      "nativeCulture": "",
+      "nativeString": "She Wolf Shakira",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "ko": "She Wolf Shakira",
+        "ru": "She Wolf Shakira"
       }
     },
     {
@@ -9209,6 +9350,19 @@
         "vi": "Vô Tận",
         "zh-Hans": "无限",
         "zh-Hant": "無盡"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "E697A9D949482C8A69A666A1FD3AC8A2",
+      "nativeCulture": "",
+      "nativeString": "Shakira Was Here",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "ko": "Shakira 왔다 감",
+        "ru": "Здесь была Shakira"
       }
     },
     {

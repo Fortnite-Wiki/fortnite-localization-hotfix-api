@@ -1,73 +1,195 @@
 {
-  "checkedAt": "2026-12-08T19:57:43+00:00",
+  "checkedAt": "2026-12-09T18:24:48+00:00",
   "baseline": false,
-  "changeCount": 2,
+  "changeCount": 12,
   "changes": [
     {
-      "type": "modified",
-      "previous": {
-        "sourceFile": "DefaultGame.ini",
-        "category": "Game",
-        "namespace": "",
-        "key": "549064B74E31519E4A149B8FA1EC09FB",
-        "nativeCulture": "",
-        "nativeString": "You’ll immediately claim <Strong>{rewards} {rewards}|plural(one=reward,other=rewards)</>",
-        "isMinimalPatch": true,
-        "localizedStrings": {
-          "fr": "Vous recevrez immédiatement <Strong>{rewards} {rewards}|plural(one=récompense,other=récompenses,many=récompenses)</>",
-          "th": "คุณจะได้รับ <Strong>{rewards} {rewards}|plural(one=รางวัล,other=รางวัล)</>ทันที"
-        }
-      },
+      "type": "added",
       "current": {
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "549064B74E31519E4A149B8FA1EC09FB",
+        "key": "0558A2B64AE8D0B9FF65B5AB3E3BA53E",
         "nativeCulture": "",
-        "nativeString": "You’ll immediately claim <Strong>{rewards} {rewards}|plural(one=reward,other=rewards)</>",
+        "nativeString": "Shakira",
         "isMinimalPatch": true,
         "localizedStrings": {
-          "ar": "ستحصل فورًا على <Strong>{rewards} {rewards}|plural(one=من المكافآت,other=من المكافآت)</>",
-          "es": "Obtendrás <Strong>{rewards} {rewards}|plural(one=recompensa,other=recompensas)</> inmediatamente",
-          "es-419": "Obtendrás inmediatamente <Strong>{rewards} {rewards}|plural(one=recompensa,other=recompensas)</>",
-          "fr": "Vous recevrez immédiatement <Strong>{rewards} {rewards}|plural(one=récompense,other=récompenses,many=récompenses)</>",
-          "ko": "<Strong>보상 {rewards}개</>를 즉시 획득합니다",
-          "ru": "Вы сразу получите <Strong>{rewards} {rewards}|plural(one=награду,few=награды,many=наград,other=награды)</>",
-          "th": "คุณจะได้รับ <Strong>{rewards} {rewards}|plural(one=รางวัล,other=รางวัล)</>ทันที",
-          "tr": "Hemen <Strong>{rewards} {rewards}|plural(one=reward,other=rewards)</> alacaksın",
-          "vi": "Bạn sẽ nhận ngay <Strong>{rewards} phần thưởng</>",
-          "zh-Hans": "你将立即领取<Strong>{rewards}个奖励</>",
-          "zh-Hant": "你將立即領取 <Strong>{rewards} 項獎勵</>"
+          "ko": "Shakira",
+          "ru": "Shakira"
         }
       }
     },
     {
-      "type": "modified",
-      "previous": {
-        "sourceFile": "DefaultGame.ini",
-        "category": "Game",
-        "namespace": "",
-        "key": "66FC00ED4892C71870B13C988279748B",
-        "nativeCulture": "",
-        "nativeString": "You’ll buy <Strong>{levels} {levels}|plural(one=level,other=levels)</> and immediately claim <Strong>{rewards} {rewards}|plural(one=reward,other=rewards)</>",
-        "isMinimalPatch": true,
-        "localizedStrings": {
-          "ja": "<Strong>{levels}レベル</>を購入し、<Strong>{rewards}個の報酬</>を即座に獲得しよう"
-        }
-      },
+      "type": "added",
       "current": {
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "66FC00ED4892C71870B13C988279748B",
+        "key": "0AC38B1341EA15A71E079EAA87D0059F",
         "nativeCulture": "",
-        "nativeString": "You’ll buy <Strong>{levels} {levels}|plural(one=level,other=levels)</> and immediately claim <Strong>{rewards} {rewards}|plural(one=reward,other=rewards)</>",
+        "nativeString": "ISABEL",
         "isMinimalPatch": true,
         "localizedStrings": {
-          "ar": "ستشتري <Strong>{levels} {levels}|plural(one=من المستويات,other=من المستويات)</> وتحصل فورًا على <Strong>{rewards} {rewards}|plural(one=من المكافآت,other=من المكافآت)</>",
-          "es": "Con la compra de <Strong>{levels} {levels}|plural(one=nivel,other=niveles)</> obtendrás <Strong>{rewards} {rewards}|plural(one=recompensa,other=recompensas)</> inmediatamente.",
-          "ko": "<Strong>{levels}레벨</>을 구매하고 <Strong>보상 {rewards}개</>를 즉시 획득합니다",
-          "zh-Hans": "你将购买<Strong>{levels}级</>并立即领取<Strong>{rewards}个奖励</>"
+          "ko": "ISABEL"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "1D73876C46E0B097812DE2A2113D296C",
+        "nativeCulture": "",
+        "nativeString": "She Wolf Shakira (reactive)",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "ko": "She Wolf Shakira(반응형)",
+          "ru": "She Wolf Shakira (меняет внешний вид)"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "34703D5043D279EE6AE963BDA2BD3A34",
+        "nativeCulture": "",
+        "nativeString": "Shakira",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "ko": "Shakira",
+          "ru": "Shakira"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "4928CD294655FA061355D086CCD5CBDA",
+        "nativeCulture": "",
+        "nativeString": "BigHeads",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "ko": "BigHeads"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "55848F514EEA4297E24560B0C48269B2",
+        "nativeCulture": "",
+        "nativeString": "She Wolf Shakira",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "ko": "She Wolf Shakira",
+          "ru": "She Wolf Shakira"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "55EE841540FF5F0F1981BA9AADD5887A",
+        "nativeCulture": "",
+        "nativeString": "Shakira Sparkle",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "ko": "Shakira 스파클",
+          "ru": "Shakira Sparkle"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "5CECF25243A7217F76FE359D64E4F302",
+        "nativeCulture": "",
+        "nativeString": "Shakira",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "ko": "Shakira",
+          "ru": "Shakira"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "B0A98B6B42030971480622900EEBCCF9",
+        "nativeCulture": "",
+        "nativeString": "The Spirit of Shakira",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "ko": "Shakira의 정신",
+          "ru": "Дух Shakira"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "B1D3B93045133BBD1F7CAA832B969A90",
+        "nativeCulture": "",
+        "nativeString": "Shakira's Intuition",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "ko": "Shakira의 직감",
+          "ru": "Интуиция Shakira"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "C5D17A1246C6675CB4525D9EFFB593CA",
+        "nativeCulture": "",
+        "nativeString": "She Wolf Shakira",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "ko": "She Wolf Shakira",
+          "ru": "She Wolf Shakira"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "E697A9D949482C8A69A666A1FD3AC8A2",
+        "nativeCulture": "",
+        "nativeString": "Shakira Was Here",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "ko": "Shakira 왔다 감",
+          "ru": "Здесь была Shakira"
         }
       }
     }
