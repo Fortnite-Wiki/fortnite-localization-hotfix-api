@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-09T18:24:48+00:00",
+  "checkedAt": "2026-12-11T00:46:03+00:00",
   "baseline": false,
-  "changeCount": 12,
+  "changeCount": 30,
   "changes": [
     {
       "type": "added",
@@ -9,13 +9,29 @@
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "0558A2B64AE8D0B9FF65B5AB3E3BA53E",
+        "key": "073805B74BD5E164A37DD789D7503971",
         "nativeCulture": "",
-        "nativeString": "Shakira",
-        "isMinimalPatch": true,
+        "nativeString": "Quest Description",
+        "isMinimalPatch": false,
         "localizedStrings": {
-          "ko": "Shakira",
-          "ru": "Shakira"
+          "ar": "اعزف \"rockstar\" واربح نجمتين أو أكثر",
+          "en": "Play \"rockstar\" and earn 2 or more Stars",
+          "de": "Spiele „rockstar“ und verdiene mindestens 2 Sterne",
+          "es": "Toca \"rockstar\" y consigue 2 estrellas o más",
+          "es-419": "Toca \"rockstar\" y consigue 2 estrellas o más",
+          "fr": "Jouer rockstar et obtenir au moins 2 étoiles",
+          "id": "Mainkan \"rockstar\" dan dapatkan 2 Bintang atau lebih",
+          "it": "Suona \"rockstar\" e ottieni 2 o più Stelle",
+          "ja": "「rockstar」をプレイして2スター以上を獲得する",
+          "ko": "rockstar'를 연주하고 별점 2개 이상 획득",
+          "pl": "Ukończ utwór „rockstar”, zdobywając co najmniej 2 gwiazdki",
+          "pt-BR": "Consiga 2 ou mais estrelas tocando \"rockstar\"",
+          "ru": "Исполните rockstar и получите не менее 2 звёзд",
+          "th": "เล่นเพลง \"rockstar\" และได้รับดาว 2 ดวงขึ้นไป",
+          "tr": "\"rockstar\" şarkısını çal ve en az 2 yıldız kazan",
+          "vi": "Biểu diễn \"rockstar\" và tích lũy từ 2 Sao trở lên",
+          "zh-Hans": "演奏《rockstar》并获得至少2星",
+          "zh-Hant": "演奏《rockstar》並獲得 2 星或以上評價"
         }
       }
     },
@@ -25,12 +41,29 @@
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "0AC38B1341EA15A71E079EAA87D0059F",
+        "key": "088EF02B4BD044D2152546AB11AC1223",
         "nativeCulture": "",
-        "nativeString": "ISABEL",
-        "isMinimalPatch": true,
+        "nativeString": "Objective Description",
+        "isMinimalPatch": false,
         "localizedStrings": {
-          "ko": "ISABEL"
+          "ar": "اعزف \"Wow.\" واربح نجمتين أو أكثر",
+          "en": "Play \"Wow.\" and earn 2 or more Stars",
+          "de": "Spiele „Wow.“ und verdiene mindestens 2 Sterne",
+          "es": "Toca \"Wow.\" y consigue 2 estrellas o más",
+          "es-419": "Toca \"Wow.\" y consigue 2 estrellas o más",
+          "fr": "Jouer Wow. et obtenir au moins 2 étoiles",
+          "id": "Mainkan \"Wow.\" dan dapatkan 2 Bintang atau lebih",
+          "it": "Suona \"Wow.\" e ottieni 2 o più Stelle",
+          "ja": "「Wow.」をプレイして2スター以上を獲得する",
+          "ko": "Wow.'를 연주하고 별점 2개 이상 획득",
+          "pl": "Ukończ utwór „Wow.”, zdobywając co najmniej 2 gwiazdki",
+          "pt-BR": "Consiga 2 ou mais estrelas tocando \"Wow.\"",
+          "ru": "Исполните Wow. и получите не менее 2 звёзд",
+          "th": "เล่นเพลง \"Wow.\" และได้รับดาว 2 ดวงขึ้นไป",
+          "tr": "\"Wow.\" şarkısını çal ve en az 2 yıldız kazan",
+          "vi": "Biểu diễn \"Wow.\" và tích lũy từ 2 Sao trở lên",
+          "zh-Hans": "演奏《Wow.》并获得至少2星",
+          "zh-Hant": "演奏《Wow.》並獲得 2 星或以上評價"
         }
       }
     },
@@ -40,13 +73,12 @@
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "1D73876C46E0B097812DE2A2113D296C",
+        "key": "16FCE04B4384751843978D8FAC750140",
         "nativeCulture": "",
-        "nativeString": "She Wolf Shakira (reactive)",
+        "nativeString": "Post Skull",
         "isMinimalPatch": true,
         "localizedStrings": {
-          "ko": "She Wolf Shakira(반응형)",
-          "ru": "She Wolf Shakira (меняет внешний вид)"
+          "ko": "Post 스컬"
         }
       }
     },
@@ -56,13 +88,12 @@
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "34703D5043D279EE6AE963BDA2BD3A34",
+        "key": "1B2C722447C8036B9E3388985F6C8F55",
         "nativeCulture": "",
-        "nativeString": "Shakira",
+        "nativeString": "Post Eagle",
         "isMinimalPatch": true,
         "localizedStrings": {
-          "ko": "Shakira",
-          "ru": "Shakira"
+          "ko": "Post 이글"
         }
       }
     },
@@ -72,12 +103,12 @@
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "4928CD294655FA061355D086CCD5CBDA",
+        "key": "1F146F424C916C80FC41F2882D3D1281",
         "nativeCulture": "",
-        "nativeString": "BigHeads",
+        "nativeString": "Post Malone",
         "isMinimalPatch": true,
         "localizedStrings": {
-          "ko": "BigHeads"
+          "ko": "Post Malone"
         }
       }
     },
@@ -87,13 +118,29 @@
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "55848F514EEA4297E24560B0C48269B2",
+        "key": "56BE86134FF103384A07E0B94EF8BC54",
         "nativeCulture": "",
-        "nativeString": "She Wolf Shakira",
-        "isMinimalPatch": true,
+        "nativeString": "Short Description",
+        "isMinimalPatch": false,
         "localizedStrings": {
-          "ko": "She Wolf Shakira",
-          "ru": "She Wolf Shakira"
+          "ar": "اعزف \"Wow.\" واربح نجمتين أو أكثر",
+          "en": "Play \"Wow.\" and earn 2 or more Stars",
+          "de": "Spiele „Wow.“ und verdiene mindestens 2 Sterne",
+          "es": "Toca \"Wow.\" y consigue 2 estrellas o más",
+          "es-419": "Toca \"Wow.\" y consigue 2 estrellas o más",
+          "fr": "Jouer Wow. et obtenir au moins 2 étoiles",
+          "id": "Mainkan \"Wow.\" dan dapatkan 2 Bintang atau lebih",
+          "it": "Suona \"Wow.\" e ottieni 2 o più Stelle",
+          "ja": "「Wow.」をプレイして2スター以上を獲得する",
+          "ko": "Wow.'를 연주하고 별점 2개 이상 획득",
+          "pl": "Ukończ utwór „Wow.”, zdobywając co najmniej 2 gwiazdki",
+          "pt-BR": "Consiga 2 ou mais estrelas tocando \"Wow.\"",
+          "ru": "Исполните Wow. и получите не менее 2 звёзд",
+          "th": "เล่นเพลง \"Wow.\" และได้รับดาว 2 ดวงขึ้นไป",
+          "tr": "\"Wow.\" şarkısını çal ve en az 2 yıldız kazan",
+          "vi": "Biểu diễn \"Wow.\" và tích lũy từ 2 Sao trở lên",
+          "zh-Hans": "演奏《Wow.》并获得至少2星",
+          "zh-Hant": "演奏《Wow.》並獲得 2 星或以上評價"
         }
       }
     },
@@ -103,13 +150,29 @@
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "55EE841540FF5F0F1981BA9AADD5887A",
+        "key": "793EF46E4B5F4A43DC1BFBBB22BCBA5F",
         "nativeCulture": "",
-        "nativeString": "Shakira Sparkle",
-        "isMinimalPatch": true,
+        "nativeString": "Quest Name",
+        "isMinimalPatch": false,
         "localizedStrings": {
-          "ko": "Shakira 스파클",
-          "ru": "Shakira Sparkle"
+          "ar": "اعزف \"rockstar\" واربح نجمتين أو أكثر",
+          "en": "Play \"Wow.\" and earn 2 or more Stars",
+          "de": "Spiele „Wow.“ und verdiene mindestens 2 Sterne",
+          "es": "Toca \"Wow.\" y consigue 2 estrellas o más",
+          "es-419": "Toca \"Wow.\" y consigue 2 estrellas o más",
+          "fr": "Jouer Wow. et obtenir au moins 2 étoiles",
+          "id": "Mainkan \"Wow.\" dan dapatkan 2 Bintang atau lebih",
+          "it": "Suona \"Wow.\" e ottieni 2 o più Stelle",
+          "ja": "「Wow.」をプレイして2スター以上を獲得する",
+          "ko": "Wow.'를 연주하고 별점 2개 이상 획득",
+          "pl": "Ukończ utwór „Wow.”, zdobywając co najmniej 2 gwiazdki",
+          "pt-BR": "Consiga 2 ou mais estrelas tocando \"Wow.\"",
+          "ru": "Исполните Wow. и получите не менее 2 звёзд",
+          "th": "เล่นเพลง \"Wow.\" และได้รับดาว 2 ดวงขึ้นไป",
+          "tr": "\"Wow.\" şarkısını çal ve en az 2 yıldız kazan",
+          "vi": "Biểu diễn \"Wow.\" và tích lũy từ 2 Sao trở lên",
+          "zh-Hans": "演奏《Wow.》并获得至少2星",
+          "zh-Hant": "演奏《Wow.》並獲得 2 星或以上評價"
         }
       }
     },
@@ -119,13 +182,12 @@
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "5CECF25243A7217F76FE359D64E4F302",
+        "key": "7C1C68864333DCBAD6C751A195C38A27",
         "nativeCulture": "",
-        "nativeString": "Shakira",
+        "nativeString": "Post Malone Jam Bundle",
         "isMinimalPatch": true,
         "localizedStrings": {
-          "ko": "Shakira",
-          "ru": "Shakira"
+          "ko": "Post Malone 잼 번들"
         }
       }
     },
@@ -135,13 +197,12 @@
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "B0A98B6B42030971480622900EEBCCF9",
+        "key": "7F3ECE2644A5DDFA13C0EAB7E658BD21",
         "nativeCulture": "",
-        "nativeString": "The Spirit of Shakira",
+        "nativeString": "Posty’s Les Paul",
         "isMinimalPatch": true,
         "localizedStrings": {
-          "ko": "Shakira의 정신",
-          "ru": "Дух Shakira"
+          "ko": "Posty의 레스폴"
         }
       }
     },
@@ -151,13 +212,29 @@
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "B1D3B93045133BBD1F7CAA832B969A90",
+        "key": "84C7DF254B8B763FDB31BBB3D8C92916",
         "nativeCulture": "",
-        "nativeString": "Shakira's Intuition",
-        "isMinimalPatch": true,
+        "nativeString": "Quest Description",
+        "isMinimalPatch": false,
         "localizedStrings": {
-          "ko": "Shakira의 직감",
-          "ru": "Интуиция Shakira"
+          "ar": "اعزف \"Congratulations\" واربح نجمتين أو أكثر",
+          "en": "Play \"Congratulations\" and earn 2 or more Stars",
+          "de": "Spiele „Congratulations“ und verdiene mindestens 2 Sterne",
+          "es": "Toca \"Congratulations\" y consigue 2 estrellas o más",
+          "es-419": "Toca \"Congratulations\" y consigue 2 estrellas o más",
+          "fr": "Jouer Congratulations et obtenir au moins 2 étoiles",
+          "id": "Mainkan \"Congratulations\" dan dapatkan 2 Bintang atau lebih",
+          "it": "Suona \"Congratulations\" e ottieni 2 o più Stelle",
+          "ja": "「Congratulations」をプレイして2スター以上を獲得する",
+          "ko": "Congratulations'를 연주하고 별점 2개 이상 획득",
+          "pl": "Ukończ utwór „Congratulations”, zdobywając co najmniej 2 gwiazdki",
+          "pt-BR": "Consiga 2 ou mais estrelas tocando \"Congratulations\"",
+          "ru": "Исполните Congratulations и получите не менее 2 звёзд",
+          "th": "เล่นเพลง \"Congratulations\" และได้รับดาว 2 ดวงขึ้นไป",
+          "tr": "\"Congratulations\" şarkısını çal ve en az 2 yıldız kazan",
+          "vi": "Biểu diễn \"Congratulations\" và tích lũy từ 2 Sao trở lên",
+          "zh-Hans": "演奏《Congratulations》并获得至少2星",
+          "zh-Hant": "演奏《Congratulations》並獲得 2 星或以上評價"
         }
       }
     },
@@ -167,13 +244,29 @@
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "C5D17A1246C6675CB4525D9EFFB593CA",
+        "key": "926968E84CD4FA82113CC5954CECA7C7",
         "nativeCulture": "",
-        "nativeString": "She Wolf Shakira",
-        "isMinimalPatch": true,
+        "nativeString": "Short Description",
+        "isMinimalPatch": false,
         "localizedStrings": {
-          "ko": "She Wolf Shakira",
-          "ru": "She Wolf Shakira"
+          "ar": "اعزف \"Congratulations\" واربح نجمتين أو أكثر",
+          "en": "Play \"Congratulations\" and earn 2 or more Stars",
+          "de": "Spiele „Congratulations“ und verdiene mindestens 2 Sterne",
+          "es": "Toca \"Congratulations\" y consigue 2 estrellas o más",
+          "es-419": "Toca \"Congratulations\" y consigue 2 estrellas o más",
+          "fr": "Jouer Congratulations et obtenir au moins 2 étoiles",
+          "id": "Mainkan \"Congratulations\" dan dapatkan 2 Bintang atau lebih",
+          "it": "Suona \"Congratulations\" e ottieni 2 o più Stelle",
+          "ja": "「Congratulations」をプレイして2スター以上を獲得する",
+          "ko": "Congratulations'를 연주하고 별점 2개 이상 획득",
+          "pl": "Ukończ utwór „Congratulations”, zdobywając co najmniej 2 gwiazdki",
+          "pt-BR": "Consiga 2 ou mais estrelas tocando \"Congratulations\"",
+          "ru": "Исполните Congratulations и получите не менее 2 звёзд",
+          "th": "เล่นเพลง \"Congratulations\" และได้รับดาว 2 ดวงขึ้นไป",
+          "tr": "\"Congratulations\" şarkısını çal ve en az 2 yıldız kazan",
+          "vi": "Biểu diễn \"Congratulations\" và tích lũy từ 2 Sao trở lên",
+          "zh-Hans": "演奏《Congratulations》并获得至少2星",
+          "zh-Hant": "演奏《Congratulations》並獲得 2 星或以上評價"
         }
       }
     },
@@ -183,13 +276,469 @@
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "E697A9D949482C8A69A666A1FD3AC8A2",
+        "key": "94FB32FC42004B14F9954381A727AE5D",
         "nativeCulture": "",
-        "nativeString": "Shakira Was Here",
+        "nativeString": "Posty’s Les Paul",
         "isMinimalPatch": true,
         "localizedStrings": {
-          "ko": "Shakira 왔다 감",
-          "ru": "Здесь была Shakira"
+          "ko": "Posty의 레스폴"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "A0F5FC804C37029810F6B0AAF00FE92B",
+        "nativeCulture": "",
+        "nativeString": "Post Guitar Smash",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "ko": "Post 기타 부수기"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "A3A59A1540475C3144D21AA1A189C09B",
+        "nativeCulture": "",
+        "nativeString": "Objective Description",
+        "isMinimalPatch": false,
+        "localizedStrings": {
+          "ar": "اعزف \"Congratulations\" واربح نجمتين أو أكثر",
+          "en": "Play \"Congratulations\" and earn 2 or more Stars",
+          "de": "Spiele „Congratulations“ und verdiene mindestens 2 Sterne",
+          "es": "Toca \"Congratulations\" y consigue 2 estrellas o más",
+          "es-419": "Toca \"Congratulations\" y consigue 2 estrellas o más",
+          "fr": "Jouer Congratulations et obtenir au moins 2 étoiles",
+          "id": "Mainkan \"Congratulations\" dan dapatkan 2 Bintang atau lebih",
+          "it": "Suona \"Congratulations\" e ottieni 2 o più Stelle",
+          "ja": "「Congratulations」をプレイして2スター以上を獲得する",
+          "ko": "Congratulations'를 연주하고 별점 2개 이상 획득",
+          "pl": "Ukończ utwór „Congratulations”, zdobywając co najmniej 2 gwiazdki",
+          "pt-BR": "Consiga 2 ou mais estrelas tocando \"Congratulations\"",
+          "ru": "Исполните Congratulations и получите не менее 2 звёзд",
+          "th": "เล่นเพลง \"Congratulations\" และได้รับดาว 2 ดวงขึ้นไป",
+          "tr": "\"Congratulations\" şarkısını çal ve en az 2 yıldız kazan",
+          "vi": "Biểu diễn \"Congratulations\" và tích lũy từ 2 Sao trở lên",
+          "zh-Hans": "演奏《Congratulations》并获得至少2星",
+          "zh-Hant": "演奏《Congratulations》並獲得 2 星或以上評價"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "AE86FC554838BCE1BBD25382A6F36E68",
+        "nativeCulture": "",
+        "nativeString": "Quest Name",
+        "isMinimalPatch": false,
+        "localizedStrings": {
+          "ar": "اعزف \"rockstar\" واربح نجمتين أو أكثر",
+          "en": "Play \"rockstar\" and earn 2 or more Stars",
+          "de": "Spiele „rockstar“ und verdiene mindestens 2 Sterne",
+          "es": "Toca \"rockstar\" y consigue 2 estrellas o más",
+          "es-419": "Toca \"rockstar\" y consigue 2 estrellas o más",
+          "fr": "Jouer rockstar et obtenir au moins 2 étoiles",
+          "id": "Mainkan \"rockstar\" dan dapatkan 2 Bintang atau lebih",
+          "it": "Suona \"rockstar\" e ottieni 2 o più Stelle",
+          "ja": "「rockstar」をプレイして2スター以上を獲得する",
+          "ko": "rockstar'를 연주하고 별점 2개 이상 획득",
+          "pl": "Ukończ utwór „rockstar”, zdobywając co najmniej 2 gwiazdki",
+          "pt-BR": "Consiga 2 ou mais estrelas tocando \"rockstar\"",
+          "ru": "Исполните rockstar и получите не менее 2 звёзд",
+          "th": "เล่นเพลง \"rockstar\" และได้รับดาว 2 ดวงขึ้นไป",
+          "tr": "\"rockstar\" şarkısını çal ve en az 2 yıldız kazan",
+          "vi": "Biểu diễn \"rockstar\" và tích lũy từ 2 Sao trở lên",
+          "zh-Hans": "演奏《rockstar》并获得至少2星",
+          "zh-Hant": "演奏《rockstar》並獲得 2 星或以上評價"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "BAAF149746AB4804956A7381EE4F9EAA",
+        "nativeCulture": "",
+        "nativeString": "Objective Description",
+        "isMinimalPatch": false,
+        "localizedStrings": {
+          "ar": "اعزف \"rockstar\" واربح نجمتين أو أكثر",
+          "en": "Play \"rockstar\" and earn 2 or more Stars",
+          "de": "Spiele „rockstar“ und verdiene mindestens 2 Sterne",
+          "es": "Toca \"rockstar\" y consigue 2 estrellas o más",
+          "es-419": "Toca \"rockstar\" y consigue 2 estrellas o más",
+          "fr": "Jouer rockstar et obtenir au moins 2 étoiles",
+          "id": "Mainkan \"rockstar\" dan dapatkan 2 Bintang atau lebih",
+          "it": "Suona \"rockstar\" e ottieni 2 o più Stelle",
+          "ja": "「rockstar」をプレイして2スター以上を獲得する",
+          "ko": "rockstar'를 연주하고 별점 2개 이상 획득",
+          "pl": "Ukończ utwór „rockstar”, zdobywając co najmniej 2 gwiazdki",
+          "pt-BR": "Consiga 2 ou mais estrelas tocando \"rockstar\"",
+          "ru": "Исполните rockstar и получите не менее 2 звёзд",
+          "th": "เล่นเพลง \"rockstar\" และได้รับดาว 2 ดวงขึ้นไป",
+          "tr": "\"rockstar\" şarkısını çal ve en az 2 yıldız kazan",
+          "vi": "Biểu diễn \"rockstar\" và tích lũy từ 2 Sao trở lên",
+          "zh-Hans": "演奏《rockstar》并获得至少2星",
+          "zh-Hant": "演奏《rockstar》並獲得 2 星或以上評價"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "BF4ED4EB49D2227C3F6F1E90C8EFC3E1",
+        "nativeCulture": "",
+        "nativeString": "Quest Flavor Text",
+        "isMinimalPatch": false,
+        "localizedStrings": {
+          "ar": "Post Malone مع Quavo",
+          "en": "Post Malone Featuring Quavo",
+          "de": "Post Malone feat. Quavo",
+          "es": "Post Malone Featuring Quavo",
+          "es-419": "Post Malone Featuring Quavo",
+          "fr": "Post Malone Featuring Quavo",
+          "id": "Post Malone Featuring Quavo",
+          "it": "Post Malone Featuring Quavo",
+          "ja": "Post Malone feat. Quavo",
+          "ko": "Post Malone feat. Quavo",
+          "pl": "Post Malone z udziałem Quavo",
+          "pt-BR": "Post Malone feat. Quavo",
+          "ru": "Post Malone при участии Quavo",
+          "th": "Post Malone (Feat. Quavo)",
+          "tr": "Post Malone (Feat. Quavo)",
+          "vi": "Post Malone Và Quavo",
+          "zh-Hans": "Post Malone（Feat. Quavo）",
+          "zh-Hant": "Post Malone (Feat. Quavo)"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "C1E093D54E19BDEB8596C39477CF0BCF",
+        "nativeCulture": "",
+        "nativeString": "Quest Flavor Text",
+        "isMinimalPatch": false,
+        "localizedStrings": {
+          "ar": "Post Malone",
+          "en": "Post Malone",
+          "de": "Post Malone",
+          "es": "Post Malone",
+          "es-419": "Post Malone",
+          "fr": "Post Malone",
+          "id": "Post Malone",
+          "it": "Post Malone",
+          "ja": "Post Malone",
+          "ko": "Post Malone",
+          "pl": "Post Malone",
+          "pt-BR": "Post Malone",
+          "ru": "Post Malone",
+          "th": "Post Malone",
+          "tr": "Post Malone",
+          "vi": "Post Malone",
+          "zh-Hans": "Post Malone",
+          "zh-Hant": "Post Malone"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "C285120C43FFE2EBE5E16FA3A4BB247E",
+        "nativeCulture": "",
+        "nativeString": "Short Description",
+        "isMinimalPatch": false,
+        "localizedStrings": {
+          "ar": "اعزف \"rockstar\" واربح نجمتين أو أكثر",
+          "en": "Play \"rockstar\" and earn 2 or more Stars",
+          "de": "Spiele „rockstar“ und verdiene mindestens 2 Sterne",
+          "es": "Toca \"rockstar\" y consigue 2 estrellas o más",
+          "es-419": "Toca \"rockstar\" y consigue 2 estrellas o más",
+          "fr": "Jouer rockstar et obtenir au moins 2 étoiles",
+          "id": "Mainkan \"rockstar\" dan dapatkan 2 Bintang atau lebih",
+          "it": "Suona \"rockstar\" e ottieni 2 o più Stelle",
+          "ja": "「rockstar」をプレイして2スター以上を獲得する",
+          "ko": "rockstar'를 연주하고 별점 2개 이상 획득",
+          "pl": "Ukończ utwór „rockstar”, zdobywając co najmniej 2 gwiazdki",
+          "pt-BR": "Consiga 2 ou mais estrelas tocando \"rockstar\"",
+          "ru": "Исполните rockstar и получите не менее 2 звёзд",
+          "th": "เล่นเพลง \"rockstar\" และได้รับดาว 2 ดวงขึ้นไป",
+          "tr": "\"rockstar\" şarkısını çal ve en az 2 yıldız kazan",
+          "vi": "Biểu diễn \"rockstar\" và tích lũy từ 2 Sao trở lên",
+          "zh-Hans": "演奏《rockstar》并获得至少2星",
+          "zh-Hant": "演奏《rockstar》並獲得 2 星或以上評價"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "C4A0E45B42BC1843FEC19A8BBDF3436D",
+        "nativeCulture": "",
+        "nativeString": "Quest Flavor Text",
+        "isMinimalPatch": false,
+        "localizedStrings": {
+          "ar": "Post Malone مع 21 Savage",
+          "en": "Post Malone Featuring 21 Savage",
+          "de": "Post Malone feat. 21 Savage",
+          "es": "Post Malone Featuring 21 Savage",
+          "es-419": "Post Malone Featuring 21 Savage",
+          "fr": "Post Malone Featuring 21 Savage",
+          "id": "Post Malone Featuring 21 Savage",
+          "it": "Post Malone Featuring 21 Savage",
+          "ja": "Post Malone feat. 21 Savage",
+          "ko": "Post Malone feat. 21 Savage",
+          "pl": "Post Malone z udziałem 21 Savage",
+          "pt-BR": "Post Malone feat. 21 Savage",
+          "ru": "Post Malone при участии 21 Savage",
+          "th": "Post Malone (Feat. 21 Savage)",
+          "tr": "Post Malone (Feat. 21 Savage)",
+          "vi": "Post Malone Và 21 Savage",
+          "zh-Hans": "Post Malone（Feat. 21 Savage）",
+          "zh-Hant": "Post Malone (Feat. 21 Savage)"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "DDFCA5D24E4E6F2DE299DF9894460918",
+        "nativeCulture": "",
+        "nativeString": "Posty’s Les Paul",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "ko": "Posty의 레스폴"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "E09EC29A46D6514B7054AAAE7892415D",
+        "nativeCulture": "",
+        "nativeString": "Posty's Claymore",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "ko": "Posty의 클레이모어"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "E614BD1B49E8050E303CBDA767DCCF7D",
+        "nativeCulture": "",
+        "nativeString": "Posty's Claymore",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "ko": "Posty의 클레이모어"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "E9EE15E04E9B48C9183BAB963EDA0C1C",
+        "nativeCulture": "",
+        "nativeString": "Quest Description",
+        "isMinimalPatch": false,
+        "localizedStrings": {
+          "ar": "اعزف \"Wow.\" واربح نجمتين أو أكثر",
+          "en": "Play \"Wow.\" and earn 2 or more Stars",
+          "de": "Spiele „Wow.“ und verdiene mindestens 2 Sterne",
+          "es": "Toca \"Wow.\" y consigue 2 estrellas o más",
+          "es-419": "Toca \"Wow.\" y consigue 2 estrellas o más",
+          "fr": "Jouer Wow. et obtenir au moins 2 étoiles",
+          "id": "Mainkan \"Wow.\" dan dapatkan 2 Bintang atau lebih",
+          "it": "Suona \"Wow.\" e ottieni 2 o più Stelle",
+          "ja": "「Wow.」をプレイして2スター以上を獲得する",
+          "ko": "Wow.'를 연주하고 별점 2개 이상 획득",
+          "pl": "Ukończ utwór „Wow.”, zdobywając co najmniej 2 gwiazdki",
+          "pt-BR": "Consiga 2 ou mais estrelas tocando \"Wow.\"",
+          "ru": "Исполните Wow. и получите не менее 2 звёзд",
+          "th": "เล่นเพลง \"Wow.\" และได้รับดาว 2 ดวงขึ้นไป",
+          "tr": "\"Wow.\" şarkısını çal ve en az 2 yıldız kazan",
+          "vi": "Biểu diễn \"Wow.\" và tích lũy từ 2 Sao trở lên",
+          "zh-Hans": "演奏《Wow.》并获得至少2星",
+          "zh-Hant": "演奏《Wow.》並獲得 2 星或以上評價"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "EA53EB1F4719C04419919EA7165C5910",
+        "nativeCulture": "",
+        "nativeString": "Post Malone Bundle",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "ko": "Post Malone 번들"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "EA6D435B4F1BC57F5EC6E29044F0AE5E",
+        "nativeCulture": "",
+        "nativeString": "Posty Smile",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "ko": "Posty 스마일"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "F53BA05142B163AAA7F3DEAB74178AE2",
+        "nativeCulture": "",
+        "nativeString": "Quest Name",
+        "isMinimalPatch": false,
+        "localizedStrings": {
+          "ar": "اعزف \"Congratulations\" واربح نجمتين أو أكثر",
+          "en": "Play \"Congratulations\" and earn 2 or more Stars",
+          "de": "Spiele „Congratulations“ und verdiene mindestens 2 Sterne",
+          "es": "Toca \"Congratulations\" y consigue 2 estrellas o más",
+          "es-419": "Toca \"Congratulations\" y consigue 2 estrellas o más",
+          "fr": "Jouer Congratulations et obtenir au moins 2 étoiles",
+          "id": "Mainkan \"Congratulations\" dan dapatkan 2 Bintang atau lebih",
+          "it": "Suona \"Congratulations\" e ottieni 2 o più Stelle",
+          "ja": "「Congratulations」をプレイして2スター以上を獲得する",
+          "ko": "Congratulations'를 연주하고 별점 2개 이상 획득",
+          "pl": "Ukończ utwór „Congratulations”, zdobywając co najmniej 2 gwiazdki",
+          "pt-BR": "Consiga 2 ou mais estrelas tocando \"Congratulations\"",
+          "ru": "Исполните Congratulations и получите не менее 2 звёзд",
+          "th": "เล่นเพลง \"Congratulations\" และได้รับดาว 2 ดวงขึ้นไป",
+          "tr": "\"Congratulations\" şarkısını çal ve en az 2 yıldız kazan",
+          "vi": "Biểu diễn \"Congratulations\" và tích lũy từ 2 Sao trở lên",
+          "zh-Hans": "演奏《Congratulations》并获得至少2星",
+          "zh-Hant": "演奏《Congratulations》並獲得 2 星或以上評價"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "",
+        "key": "FCFBDF6341A417E536E2668491CAD0C9",
+        "nativeCulture": "",
+        "nativeString": "Posty’s Les Paul",
+        "isMinimalPatch": true,
+        "localizedStrings": {
+          "ko": "Posty의 레스폴"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "BrightCalmWorldModifiersUI",
+        "key": "Description_Weapons_DiamondDrawCrownHunter",
+        "nativeCulture": "",
+        "nativeString": "Diamond Draw Revolver, Crown Hunter AR",
+        "isMinimalPatch": false,
+        "localizedStrings": {
+          "ar": "مسدس اللهاث الأخير، بندقية هجومية محطمة الدروع",
+          "en": "Last Gasp Pistol, Shield Breaker AR",
+          "de": "Pistole „Letzter Atemzug“, Sturmgewehr „Schildbrecher“",
+          "es": "Pistola último aliento, fusil de asalto rompescudos",
+          "es-419": "Pistola Último aliento, rifle de asalto rompescudo",
+          "fr": "Pistolet Dernier souffle, Fusil d'assaut perforant",
+          "id": "Pistol Upaya Terakhir, AR Penghancur Perisai",
+          "it": "Pistola Ultimo respiro, FdA Spaccascudi",
+          "ja": "ラストギャスプ ピストル、シールドブレイカー アサルトライフル",
+          "ko": "최후의 발악 권총, 보호막 파괴 돌격소총",
+          "pl": "Pistolet Ostatnie Tchnienie, karabin szturmowy Tarczownik",
+          "pt-BR": "Pistola Último Suspiro, Rifle de Assalto Quebra Escudo",
+          "ru": "Пистолет «Кислородный баллон», автомат «Щитолом»",
+          "th": "ปืนพกลาสแกสป์, ปืนไรเฟิลจู่โจมทำลายเกราะ",
+          "tr": "Rahat Bir Nefes Tabancası, Kalkan Kırıcı Taarruz Tüfeği",
+          "vi": "Súng Lục Lấy Hơi Cuối, Súng Trường Phá Khiên",
+          "zh-Hans": "最后的喘息手枪，护盾破坏者突击步枪",
+          "zh-Hant": "最後一口氣手槍、破盾突擊步槍"
+        }
+      }
+    },
+    {
+      "type": "added",
+      "current": {
+        "sourceFile": "DefaultGame.ini",
+        "category": "Game",
+        "namespace": "BrightCalmWorldModifiersUI",
+        "key": "Description_Weapons_ElectricalSurge",
+        "nativeCulture": "",
+        "nativeString": "Electrical Surge AR",
+        "isMinimalPatch": false,
+        "localizedStrings": {
+          "ar": "بندقية حامل التاج الهجومية",
+          "en": "Crown Holder AR",
+          "de": "Kronenträger-Sturmgewehr",
+          "es": "Fusil de asalto Portacoronas",
+          "es-419": "Rifle portacoronas",
+          "fr": "Fusil d'assaut impérial",
+          "id": "AR Pemegang Mahkota",
+          "it": "FdA Portacorona",
+          "ja": "クラウンホルダー アサルトライフル",
+          "ko": "크라운 홀더 돌격소총",
+          "pl": "Karabin szturmowy Koronowana Głowa",
+          "pt-BR": "Rifle de Assalto da Realeza",
+          "ru": "Автомат «Венценосец»",
+          "th": "ปืนไรเฟิลจู่โจมคราวน์โฮลเดอร์",
+          "tr": "Crown Holder Taarruz Tüfeği",
+          "vi": "Súng AR Thợ Săn Vương Miện",
+          "zh-Hans": "冠冕持有者突击步枪",
+          "zh-Hant": "奪冠者突擊步槍"
         }
       }
     }
