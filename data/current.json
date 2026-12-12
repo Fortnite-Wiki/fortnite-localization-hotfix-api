@@ -1,47 +1,18 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-12-12T07:56:06+00:00",
-  "contentSha256": "b955f804ae31c1fbf56476d050d80a7c93a6eec09e7f0778ef6b3c5a13f59bf2",
-  "count": 681,
+  "checkedAt": "2026-12-12T23:43:41+00:00",
+  "contentSha256": "709912c4fde580c326da4d05446181a0037b7484878bcbe3e883198254d3878b",
+  "count": 682,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "2d4f50277894b1394bd46bcf479f772f0e3ad99cf7e6555b239b8efbaf958215",
-      "uploaded": "2026-12-12T00:20:54.110Z",
-      "records": 681
+      "hash": "8181c7833baa53d6a1232fdfe055bf8bc37a88cc886b0124e452f962f0e188fe",
+      "uploaded": "2026-12-12T22:12:27.776Z",
+      "records": 682
     }
   ],
   "replacements": [
-    {
-      "sourceFile": "DefaultGame.ini",
-      "category": "Game",
-      "namespace": "",
-      "key": "01337495D5FC4682A58C5742C02A64B1",
-      "nativeCulture": "",
-      "nativeString": "Shredder Bundle",
-      "isMinimalPatch": false,
-      "localizedStrings": {
-        "ar": "حزمة شريدر",
-        "en": "Shredder Pack",
-        "de": "Shredder-Paket",
-        "es": "Pack de Destructor",
-        "es-419": "Paquete Destructor",
-        "fr": "Pack Shredder",
-        "id": "Paket Shredder",
-        "it": "Pacchetto Shredder",
-        "ja": "シュレッダーパック",
-        "ko": "슈레더 팩",
-        "pl": "Pakiet Shreddera",
-        "pt-BR": "Pacote Destruidor",
-        "ru": "Набор «Шреддер»",
-        "th": "แพ็กเชรดเดอร์",
-        "tr": "Shredder Paketi",
-        "vi": "Gói Shredder",
-        "zh-Hans": "施莱德组合包",
-        "zh-Hant": "許瑞德組合包"
-      }
-    },
     {
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
@@ -2484,6 +2455,35 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "4118FF7A429189880F10C4ABCA06BC60",
+      "nativeCulture": "",
+      "nativeString": "Shredder Bundle",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "حزمة شريدر",
+        "en": "Shredder Pack",
+        "de": "Shredder-Paket",
+        "es": "Pack de Destructor",
+        "es-419": "Paquete Destructor",
+        "fr": "Pack Shredder",
+        "id": "Paket Shredder",
+        "it": "Pacchetto Shredder",
+        "ja": "シュレッダーパック",
+        "ko": "슈레더 팩",
+        "pl": "Pakiet Shreddera",
+        "pt-BR": "Pacote Destruidor",
+        "ru": "Набор «Шреддер»",
+        "th": "แพ็กเชรดเดอร์",
+        "tr": "Shredder Paketi",
+        "vi": "Gói Shredder",
+        "zh-Hans": "施莱德组合包",
+        "zh-Hant": "許瑞德組合包"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "415D35AF44DE8F049BB524968BCF5AD0",
       "nativeCulture": "",
       "nativeString": "Infinite",
@@ -3326,7 +3326,7 @@
       "namespace": "",
       "key": "556E65FE47B79979323B4897FD44EB50",
       "nativeCulture": "",
-      "nativeString": "Placeholder5",
+      "nativeString": "TBD",
       "isMinimalPatch": false,
       "localizedStrings": {
         "ar": "مُرافِق",
@@ -5473,6 +5473,35 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "8B4EE534460928960E11DA88B4E15E01",
+      "nativeCulture": "",
+      "nativeString": "Harvest's Bounty Bundle",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "حزمة كونغ فو باندا",
+        "en": "Kung Fu Panda Bundle",
+        "de": "Kung Fu Panda-Paket",
+        "es": "Lote de Kung Fu Panda",
+        "es-419": "Lote Kung Fu Panda",
+        "fr": "Pack Kung Fu Panda",
+        "id": "Bundel Kung Fu Panda",
+        "it": "Bundle Kung Fu Panda",
+        "ja": "カンフー・パンダ バンドル",
+        "ko": "쿵푸팬더 번들",
+        "pl": "Zestaw Kung Fu Panda",
+        "pt-BR": "Pacotão Kung Fu Panda",
+        "ru": "Набор «Кунг-фу Панда»",
+        "th": "บันเดิลกังฟูแพนด้า",
+        "tr": "Kung Fu Panda Paketi",
+        "vi": "Bộ Quà Kung Fu Panda",
+        "zh-Hans": "功夫熊猫同捆包",
+        "zh-Hant": "功夫熊貓組合包"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "8B8FA6FA41578483E7140795F88964CE",
       "nativeCulture": "",
       "nativeString": "Frozen Burdee",
@@ -5623,35 +5652,6 @@
       "localizedStrings": {
         "es": "Eterno",
         "es-419": "Eterno"
-      }
-    },
-    {
-      "sourceFile": "DefaultGame.ini",
-      "category": "Game",
-      "namespace": "",
-      "key": "8D50E60147FC44F53E31B6BA3B22AB14",
-      "nativeCulture": "",
-      "nativeString": "Set_10",
-      "isMinimalPatch": false,
-      "localizedStrings": {
-        "ar": "كونغ فو باندا",
-        "en": "Kung Fu Panda",
-        "de": "Kung Fu Panda",
-        "es": "Kung Fu Panda",
-        "es-419": "Kung Fu Panda",
-        "fr": "Kung Fu Panda",
-        "id": "Kung Fu Panda",
-        "it": "Kung Fu Panda",
-        "ja": "カンフー・パンダ",
-        "ko": "쿵푸팬더",
-        "pl": "Kung Fu Panda",
-        "pt-BR": "Kung Fu Panda",
-        "ru": "Кунг-фу панда",
-        "th": "กังฟูแพนด้า",
-        "tr": "Kung Fu Panda",
-        "vi": "Kung Fu Panda",
-        "zh-Hans": "功夫熊猫",
-        "zh-Hant": "功夫熊猫"
       }
     },
     {
@@ -9698,6 +9698,35 @@
         "vi": "NASCAR Next Gen Chevrolet Camaro ZL1",
         "zh-hans": "NASCAR Next Gen Chevrolet Camaro ZL1",
         "zh-Hant": "NASCAR Next Gen Chevrolet Camaro ZL1"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "DD626B584BCF41E218616EAC509B8493",
+      "nativeCulture": "",
+      "nativeString": "Set_02",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "Hello Neighbor",
+        "en": "Hello Neighbor",
+        "de": "Hello Neighbor",
+        "es": "Hello Neighbor",
+        "es-419": "Hello Neighbor",
+        "fr": "Hello Neighbor",
+        "id": "Hello Neighbor",
+        "it": "Hello Neighbor",
+        "ja": "Hello Neighbor",
+        "ko": "헬로 네이버",
+        "pl": "Hello Neighbor",
+        "pt-BR": "Hello Neighbor",
+        "ru": "Hello Neighbor",
+        "th": "Hello Neighbor",
+        "tr": "Hello Neighbor",
+        "vi": "Hello Neighbor",
+        "zh-Hans": "你好邻居",
+        "zh-Hant": "Hello Neighbor"
       }
     },
     {
