@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-12-12T23:43:41+00:00",
-  "contentSha256": "709912c4fde580c326da4d05446181a0037b7484878bcbe3e883198254d3878b",
-  "count": 682,
+  "checkedAt": "2026-12-15T13:19:35+00:00",
+  "contentSha256": "9dcbcfad2567c05e059edf6b3d68bf802de1bf053aba454cf26006a680d744de",
+  "count": 684,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "8181c7833baa53d6a1232fdfe055bf8bc37a88cc886b0124e452f962f0e188fe",
-      "uploaded": "2026-12-12T22:12:27.776Z",
-      "records": 682
+      "hash": "856056ad846baa6b860d9cc1b895e146fd87f62acaf68968429decbce0c7dc15",
+      "uploaded": "2026-12-14T20:24:55.232Z",
+      "records": 684
     }
   ],
   "replacements": [
@@ -5658,6 +5658,35 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "8D50E60147FC44F53E31B6BA3B22AB14",
+      "nativeCulture": "",
+      "nativeString": "Set_10",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "كونغ فو باندا",
+        "en": "Kung Fu Panda",
+        "de": "Kung Fu Panda",
+        "es": "Kung Fu Panda",
+        "es-419": "Kung Fu Panda",
+        "fr": "Kung Fu Panda",
+        "id": "Kung Fu Panda",
+        "it": "Kung Fu Panda",
+        "ja": "カンフー・パンダ",
+        "ko": "쿵푸팬더",
+        "pl": "Kung Fu Panda",
+        "pt-BR": "Kung Fu Panda",
+        "ru": "Кунг-фу панда",
+        "th": "กังฟูแพนด้า",
+        "tr": "Kung Fu Panda",
+        "vi": "Kung Fu Panda",
+        "zh-Hans": "功夫熊猫",
+        "zh-Hant": "功夫熊猫"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "8D8205164A0B4233E08FF0801D05F461",
       "nativeCulture": "",
       "nativeString": "Rivalry Legend 9",
@@ -6777,6 +6806,35 @@
         "vi": "Jimmy Thomas",
         "zh-Hans": "Jimmy Thomas",
         "zh-Hant": "Jimmy Thomas"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "A38724C8458033C609AEEA95A38BE181",
+      "nativeCulture": "",
+      "nativeString": "Set_09",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "Post Malone",
+        "en": "Post Malone",
+        "de": "Post Malone",
+        "es": "Post Malone",
+        "es-419": "Post Malone",
+        "fr": "Post Malone",
+        "id": "Post Malone",
+        "it": "Post Malone",
+        "ja": "Post Malone",
+        "ko": "Post Malone",
+        "pl": "Post Malone",
+        "pt-BR": "Post Malone",
+        "ru": "Post Malone",
+        "th": "Post Malone",
+        "tr": "Post Malone",
+        "vi": "Post Malone",
+        "zh-Hans": "Post Malone",
+        "zh-Hant": "Post Malone"
       }
     },
     {
