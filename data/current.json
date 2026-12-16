@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-12-15T13:19:35+00:00",
-  "contentSha256": "9dcbcfad2567c05e059edf6b3d68bf802de1bf053aba454cf26006a680d744de",
-  "count": 684,
+  "checkedAt": "2026-12-16T06:40:48+00:00",
+  "contentSha256": "038eec61ad1335b6ec80b620b72db42177de60f46cf14cd15af8019ef4a404be",
+  "count": 691,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "856056ad846baa6b860d9cc1b895e146fd87f62acaf68968429decbce0c7dc15",
-      "uploaded": "2026-12-14T20:24:55.232Z",
-      "records": 684
+      "hash": "8f880ce03c8c1cf11f26bbf31647d4cea938d1c3b9721caa93934a8d8f6a18e8",
+      "uploaded": "2026-12-16T00:02:25.063Z",
+      "records": 691
     }
   ],
   "replacements": [
@@ -1622,6 +1622,35 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "21ECDB3E4D73BF933203059F937D6B83",
+      "nativeCulture": "",
+      "nativeString": "Frozen Glytch",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "روح الخلل المتجمدة",
+        "en": "Frozen Glitch",
+        "de": "Frostiger Glitch",
+        "es": "Glitch congelado",
+        "es-419": "Glitch congelado",
+        "fr": "Glitch de givre",
+        "id": "Glitch Beku",
+        "it": "Glitch congelato",
+        "ja": "フローズン グリッチ",
+        "ko": "얼어붙은 글리치",
+        "pl": "Mroźny Glitch",
+        "pt-BR": "Bugado Congelado",
+        "ru": "Замёрзший Глюк",
+        "th": "กลิตช์เยือกแข็ง",
+        "tr": "Buzdan Arıza",
+        "vi": "Sự Cố Đóng Băng",
+        "zh-Hans": "冰冻故障",
+        "zh-Hant": "冰凍異常"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "225616A1483B4D30C5C3F4B7BA85A3B0",
       "nativeCulture": "",
       "nativeString": "EPIC GAMES",
@@ -1673,6 +1702,35 @@
         "vi": "Một số chức năng tủ đồ hiện đang tạm thời không khả dụng. Mọi thay đổi bạn thực hiện đối với tủ đồ có thể không được lưu. Vui lòng thử lại sau.",
         "zh-Hans": "部分仓库服务暂不可用。对仓库的修改可能不会被保存。请稍后再试。",
         "zh-Hant": "部分儲物櫃服務目前暫時無法使用。你對儲物櫃所做的更動可能無法儲存。請稍後再試。"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "24A8000441F3507B5375B8B46F2EF8B7",
+      "nativeCulture": "",
+      "nativeString": "Infinite Glytch",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "روح الخلل اللانهائية",
+        "en": "Infinite Glitch",
+        "de": "Unendlicher Glitch",
+        "es": "Glitch infinito",
+        "es-419": "Glitch infinito",
+        "fr": "Glitch de l'infinité",
+        "id": "Glitch Infinite",
+        "it": "Glitch infinito",
+        "ja": "インフィニティ グリッチ",
+        "ko": "인피니트 글리치",
+        "pl": "Bezkresny Glitch",
+        "pt-BR": "Bugado Infinito",
+        "ru": "Вечный Глюк",
+        "th": "กลิตช์อินฟินิต",
+        "tr": "Sonsuz Arıza",
+        "vi": "Sự Cố Vô Hạn",
+        "zh-Hans": "无限故障",
+        "zh-Hant": "無盡異常"
       }
     },
     {
@@ -1846,6 +1904,18 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "2C0E798E475A5572DEEEFCAE7911E01F",
+      "nativeCulture": "",
+      "nativeString": "Po’s Dumplings",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "zh-Hans": "阿宝的包子"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "2C879BB3402C4CAC3587F08115756C68",
       "nativeCulture": "",
       "nativeString": "Set_05",
@@ -1959,6 +2029,35 @@
       "isMinimalPatch": true,
       "localizedStrings": {
         "pt-BR": "Mesa de Laje Blocolé"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "30182EF94CFE15B8C719ADBBF5FDC243",
+      "nativeCulture": "",
+      "nativeString": "Bun Bun Bundle",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "حزمة خزانة Girlies Squad",
+        "en": "Girlies Squad Locker Bundle",
+        "de": "Girlies Squad-Spindpaket",
+        "es": "Lote de taquilla de Girlies Squad",
+        "es-419": "Lote Casillero de Girlies Squad",
+        "fr": "Pack de casier de Girlies Squad",
+        "id": "Bundel Loker Skuad Girlies",
+        "it": "Bundle armadietto Squadra Girlies",
+        "ja": "ガーリーズ・スクワッドのロッカー バンドル",
+        "ko": "Girlies Squad 보관함 번들",
+        "pl": "Zestaw Z Szafki Dziewczyn",
+        "pt-BR": "Pacotão Vestiário do Girlies Squad",
+        "ru": "Комплект шкафчика Girlies Squad",
+        "th": "บันเดิลล็อกเกอร์ทีม Girlies",
+        "tr": "Kızlar Ekibi Dolabım Paketi",
+        "vi": "Bộ Quà Tủ Đồ Biệt Đội Hội Chị Em",
+        "zh-Hans": "女孩联盟仓库同捆包",
+        "zh-Hant": "Girlies Squad 儲物櫃組合包"
       }
     },
     {
@@ -3051,6 +3150,18 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "5024F6984D3DD120F6E81D907DA21621",
+      "nativeCulture": "",
+      "nativeString": "Dumpling Heart",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "zh-Hans": "包子之心"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "5139F30DA6541F792FF58491A6541F79",
       "nativeCulture": "",
       "nativeString": "Wipe Enemy Teams or Reboot",
@@ -3769,6 +3880,35 @@
         "vi": "Đóng",
         "zh-Hans": "关闭",
         "zh-Hant": "關閉"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "6504CE3F4658D4EA8C3CDEAD486E9F80",
+      "nativeCulture": "",
+      "nativeString": "Set_03",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "Reanimal",
+        "en": "Reanimal",
+        "de": "Reanimal",
+        "es": "Reanimal",
+        "es-419": "Reanimal",
+        "fr": "Reanimal",
+        "id": "Reanimal",
+        "it": "Reanimal",
+        "ja": "Reanimal",
+        "ko": "Reanimal",
+        "pl": "Reanimal",
+        "pt-BR": "Reanimal",
+        "ru": "Reanimal",
+        "th": "Reanimal",
+        "tr": "Reanimal",
+        "vi": "Reanimal",
+        "zh-Hans": "Reanimal",
+        "zh-Hant": "生靈重塑"
       }
     },
     {
@@ -10100,6 +10240,27 @@
         "vi": "{0} {1}",
         "zh-Hans": "{0} {1}",
         "zh-Hant": "{0} {1}"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "E3B0937E44BDF3B008FFB194F94F064B",
+      "nativeCulture": "",
+      "nativeString": "Bow",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "ar": "انحناء",
+        "id": "Hormat",
+        "it": "Inchino",
+        "ja": "お辞儀する",
+        "ko": "인사",
+        "pl": "Ukłon",
+        "ru": "Поклон",
+        "vi": "Cúi Chào",
+        "zh-Hans": "鞠躬",
+        "zh-Hant": "鞠躬"
       }
     },
     {
