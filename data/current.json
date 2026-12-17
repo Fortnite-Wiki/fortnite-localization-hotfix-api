@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-12-17T10:25:59+00:00",
-  "contentSha256": "936721733e5de5fcafed0ea78ffa5a2060ca87707feb2d668ac052bd911b5b9a",
-  "count": 385,
+  "checkedAt": "2026-12-17T16:47:58+00:00",
+  "contentSha256": "c45aabb51ef38a9cddc6196101ac97c07cb1a0e3fd96a59bae91a0cdf3ebb67a",
+  "count": 386,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "ac8673dcdfd01500e31daec366ad640720a820d580cd51f760a4c1a9bc27b104",
-      "uploaded": "2026-12-17T09:03:59.773Z",
-      "records": 385
+      "hash": "4646d0e1442383803347ef2cd163d6dd0669fca592587256a8fcc512a738dc1b",
+      "uploaded": "2026-12-17T16:01:03.479Z",
+      "records": 386
     }
   ],
   "replacements": [
@@ -454,6 +454,35 @@
         "vi": "Đại Cao Thủ Kình Địch 2",
         "zh-hans": "对决宗师2",
         "zh-Hant": "宿敵對決宗師 2"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "125681F44F64A02EAD77E89BDDF324CE",
+      "nativeCulture": "",
+      "nativeString": "Set_02",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "كثيب",
+        "en": "DUNE",
+        "de": "DUNE",
+        "es": "DUNE",
+        "es-419": "DUNE",
+        "fr": "DUNE",
+        "id": "DUNE",
+        "it": "DUNE",
+        "ja": "砂の惑星／デューン",
+        "ko": "듄",
+        "pl": "DIUNA",
+        "pt-BR": "DUNA",
+        "ru": "Дюна",
+        "th": "ดูน",
+        "tr": "DUNE",
+        "vi": "DUNE",
+        "zh-Hans": "沙丘",
+        "zh-Hant": "沙丘"
       }
     },
     {
