@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-12-17T23:57:55+00:00",
-  "contentSha256": "99fc31eb98351416fca8c8ee2fcb283e337bf3953d3feb2bf55eb336c069e0e7",
-  "count": 504,
+  "checkedAt": "2026-12-18T04:43:12+00:00",
+  "contentSha256": "86492a5097c5cbd5e76ef70ce1d4fc002c4f70a37a95d1452ceb8ec4681fed0a",
+  "count": 506,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "4561faae6d429114c4996fcd19aad6aceb819b7e36d958838d60dc1643e780ad",
-      "uploaded": "2026-12-17T22:22:14.802Z",
-      "records": 504
+      "hash": "fa8e52c3a01b0025d22fa8cccb8708a84bf2c7db829f6f3c526c09b7c9fb415f",
+      "uploaded": "2026-12-18T03:07:06.023Z",
+      "records": 506
     }
   ],
   "replacements": [
@@ -2335,6 +2335,35 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "3AF01B5C1841877077987ACA18418770",
+      "nativeCulture": "",
+      "nativeString": "https://steamcommunity.com/profiles/76561198678598919",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "",
+        "en": "",
+        "de": "",
+        "es": "",
+        "es-419": "",
+        "fr": "",
+        "id": "",
+        "it": "",
+        "ja": "",
+        "ko": "",
+        "pl": "",
+        "pt-BR": "",
+        "ru": "",
+        "th": "",
+        "tr": "",
+        "vi": "",
+        "zh-Hans": "",
+        "zh-Hant": ""
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "3B42500A42AE8329EC25F7A7B48499EE",
       "nativeCulture": "",
       "nativeString": "Infinite Burdee",
@@ -3708,6 +3737,35 @@
       "localizedStrings": {
         "fr": "Accomplir des quêtes de Chamèche",
         "vi": "Hoàn thành Nhiệm Vụ Boomkitty"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "5855BFB14098AEA218C47E9E866E5974",
+      "nativeCulture": "",
+      "nativeString": "Set_07",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "Stray",
+        "en": "Stray",
+        "de": "Stray",
+        "es": "Stray",
+        "es-419": "Stray",
+        "fr": "Stray",
+        "id": "Stray",
+        "it": "Stray",
+        "ja": "Stray",
+        "ko": "스트레이",
+        "pl": "Stray",
+        "pt-BR": "Stray",
+        "ru": "Stray",
+        "th": "Stray",
+        "tr": "Stray",
+        "vi": "Stray",
+        "zh-Hans": "迷失",
+        "zh-Hant": "浪貓"
       }
     },
     {
