@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-12-18T20:45:49+00:00",
-  "contentSha256": "5bb3d9d0236ebf222da63a8e7707a818b11c34d3c68a764cc4638d3f7366bea8",
-  "count": 511,
+  "checkedAt": "2026-12-19T19:13:46+00:00",
+  "contentSha256": "32907aec336cd1549acd91652747ff633703f5b7f6c1cf3c9512ad78560a11ad",
+  "count": 513,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "fb377cbf645c1847014a7ffaf5b110a136b31bb8e204b2aa17f374b5098358c8",
-      "uploaded": "2026-12-18T20:24:16.276Z",
-      "records": 511
+      "hash": "712d96eb50a43b663a1d314226394068afc3a1f5e99ddd7c47addbb80053ccf6",
+      "uploaded": "2026-12-19T17:00:47.243Z",
+      "records": 513
     }
   ],
   "replacements": [
@@ -4533,6 +4533,35 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "6C437B8645D410FA35F1AAB0636E3909",
+      "nativeCulture": "",
+      "nativeString": "Set_08",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "Tfue",
+        "en": "Tfue",
+        "de": "Tfue",
+        "es": "Tfue",
+        "es-419": "Tfue",
+        "fr": "Tfue",
+        "id": "Tfue",
+        "it": "Tfue",
+        "ja": "Tfue",
+        "ko": "Tfue",
+        "pl": "Tfue",
+        "pt-BR": "Tfue",
+        "ru": "Tfue",
+        "th": "Tfue",
+        "tr": "Tfue",
+        "vi": "Tfue",
+        "zh-Hans": "Tfue",
+        "zh-Hant": "Tfue"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "6CA52B714C959D3EA66949B97A1E9AE8",
       "nativeCulture": "",
       "nativeString": "Blank",
@@ -5268,6 +5297,18 @@
         "vi": "Phong Cách Phủ Màu Nissan Skyline 2027",
         "zh-Hans": "2027 Nissan Skyline配色风格",
         "zh-Hant": "2027 Nissan Skyline 彩繪樣式"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "7DD1555047CAE3EBB2D777AB045C2F2D",
+      "nativeCulture": "",
+      "nativeString": "Join Team Bingerbread",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "en": "Join Team Gingerbread"
       }
     },
     {
