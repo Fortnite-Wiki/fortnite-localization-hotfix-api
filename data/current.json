@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-12-19T19:13:46+00:00",
-  "contentSha256": "32907aec336cd1549acd91652747ff633703f5b7f6c1cf3c9512ad78560a11ad",
-  "count": 513,
+  "checkedAt": "2026-12-21T19:30:22+00:00",
+  "contentSha256": "dcffea95b3349ac5f0e585979de9a98a7ab278362d7f22f260f26240fc9f2f37",
+  "count": 514,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "712d96eb50a43b663a1d314226394068afc3a1f5e99ddd7c47addbb80053ccf6",
-      "uploaded": "2026-12-19T17:00:47.243Z",
-      "records": 513
+      "hash": "a4285203e3588a2a1902d9377a211b706c421e6870c7aefa71980905134c14fc",
+      "uploaded": "2026-12-21T19:01:12.259Z",
+      "records": 514
     }
   ],
   "replacements": [
@@ -1748,6 +1748,34 @@
       "localizedStrings": {
         "fr": "Parler à Pecto-Raoul ou Rudy pour planifier les prochaines étapes",
         "pt-BR": "Fale com Minúsculo ou com Rudinei para planejar os próximos passos"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "2AB3F70B4A0356FC5D115485A61DA4D8",
+      "nativeCulture": "",
+      "nativeString": "Particle",
+      "isMinimalPatch": true,
+      "localizedStrings": {
+        "ar": "الجُسيم",
+        "de": "Partikel",
+        "es": "Partícula",
+        "es-419": "Partícula",
+        "fr": "Particule",
+        "id": "Partikel",
+        "it": "Particella",
+        "ja": "パーティクル",
+        "ko": "파티클",
+        "pl": "Cząsteczka",
+        "pt-BR": "Partícula",
+        "ru": "Частица",
+        "th": "อนุภาค",
+        "tr": "Parçacık",
+        "vi": "Hạt",
+        "zh-Hans": "微粒",
+        "zh-Hant": "粒子"
       }
     },
     {

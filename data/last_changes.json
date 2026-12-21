@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-19T19:13:46+00:00",
+  "checkedAt": "2026-12-21T19:30:22+00:00",
   "baseline": false,
-  "changeCount": 2,
+  "changeCount": 1,
   "changes": [
     {
       "type": "added",
@@ -9,44 +9,28 @@
         "sourceFile": "DefaultGame.ini",
         "category": "Game",
         "namespace": "",
-        "key": "6C437B8645D410FA35F1AAB0636E3909",
+        "key": "2AB3F70B4A0356FC5D115485A61DA4D8",
         "nativeCulture": "",
-        "nativeString": "Set_08",
-        "isMinimalPatch": false,
-        "localizedStrings": {
-          "ar": "Tfue",
-          "en": "Tfue",
-          "de": "Tfue",
-          "es": "Tfue",
-          "es-419": "Tfue",
-          "fr": "Tfue",
-          "id": "Tfue",
-          "it": "Tfue",
-          "ja": "Tfue",
-          "ko": "Tfue",
-          "pl": "Tfue",
-          "pt-BR": "Tfue",
-          "ru": "Tfue",
-          "th": "Tfue",
-          "tr": "Tfue",
-          "vi": "Tfue",
-          "zh-Hans": "Tfue",
-          "zh-Hant": "Tfue"
-        }
-      }
-    },
-    {
-      "type": "added",
-      "current": {
-        "sourceFile": "DefaultGame.ini",
-        "category": "Game",
-        "namespace": "",
-        "key": "7DD1555047CAE3EBB2D777AB045C2F2D",
-        "nativeCulture": "",
-        "nativeString": "Join Team Bingerbread",
+        "nativeString": "Particle",
         "isMinimalPatch": true,
         "localizedStrings": {
-          "en": "Join Team Gingerbread"
+          "ar": "الجُسيم",
+          "de": "Partikel",
+          "es": "Partícula",
+          "es-419": "Partícula",
+          "fr": "Particule",
+          "id": "Partikel",
+          "it": "Particella",
+          "ja": "パーティクル",
+          "ko": "파티클",
+          "pl": "Cząsteczka",
+          "pt-BR": "Partícula",
+          "ru": "Частица",
+          "th": "อนุภาค",
+          "tr": "Parçacık",
+          "vi": "Hạt",
+          "zh-Hans": "微粒",
+          "zh-Hant": "粒子"
         }
       }
     }
