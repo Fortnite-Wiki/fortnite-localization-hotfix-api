@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-12-22T21:04:58+00:00",
-  "contentSha256": "5c7e894425cc1b64ec3caa311bf21c33c2a3795942fda469110105ee2c5d3dcf",
-  "count": 539,
+  "checkedAt": "2026-12-23T15:00:30+00:00",
+  "contentSha256": "b18c139cedaf8ed3b8fe6bb52975cc56cd8daebc1bec41e26963b7c9248044d7",
+  "count": 541,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "8c84f68ec88fe0ed7e08faa7f3e9ce5bd4146a0e6b6d05d21d233696d8240386",
-      "uploaded": "2026-12-22T16:58:58.655Z",
-      "records": 539
+      "hash": "a46da8912ff62cddb01b4dbfe674f0d58631057516f67470a30434dc9c9ff0aa",
+      "uploaded": "2026-12-23T13:59:58.463Z",
+      "records": 541
     }
   ],
   "replacements": [
@@ -1283,6 +1283,35 @@
       "isMinimalPatch": true,
       "localizedStrings": {
         "pt-BR": "Minúsculo"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "1C8352804BE6E1D571E6BC97133E3D9B",
+      "nativeCulture": "",
+      "nativeString": "Set_04",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "الآليات المدمرة",
+        "en": "Murder Drones",
+        "de": "Murder Drones",
+        "es": "Matadrones",
+        "es-419": "Matadrones",
+        "fr": "Murder Drones",
+        "id": "Murder Drones",
+        "it": "Murder Drones",
+        "ja": "マーダードローンズ",
+        "ko": "학살 드론",
+        "pl": "Murder Drones",
+        "pt-BR": "Murder Drones",
+        "ru": "Дроны-убийцы",
+        "th": "เมอร์เดอร์โดรนส์",
+        "tr": "Murder Drones",
+        "vi": "Cơ Khí Sát Sinh",
+        "zh-Hans": "无机杀手",
+        "zh-Hant": "無機殺手"
       }
     },
     {
@@ -9847,6 +9876,35 @@
         "vi": "Pepp - Đỏ Cam",
         "zh-Hans": "椒辣 - 橙红",
         "zh-Hant": "辣辣 - 橘紅"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "D2A41D0F40C8C608014D3EA4DAFD566E",
+      "nativeCulture": "",
+      "nativeString": "Set_09",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "أرض عجائب التايتنز",
+        "en": "Titan Wonderland",
+        "de": "Titans-Winterspaß",
+        "es": "Jóvenes invernales",
+        "es-419": "Jóvenes invernales",
+        "fr": "Teen Titans : magie hivernale",
+        "id": "Titan Wonderland",
+        "it": "Titan Wonderland",
+        "ja": "Titan Wonderland",
+        "ko": "타이탄 원더랜드",
+        "pl": "Titan Wonderland",
+        "pt-BR": "Titãs Invernais",
+        "ru": "Зимние титаны",
+        "th": "ดินแดนมหัศจรรย์ไททัน",
+        "tr": "Titan Wonderland",
+        "vi": "Xứ Sở Titan",
+        "zh-Hans": "泰坦仙境",
+        "zh-Hant": "悍將冬日仙境"
       }
     },
     {
