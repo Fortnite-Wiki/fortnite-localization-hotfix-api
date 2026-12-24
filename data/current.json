@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "offline": false,
-  "checkedAt": "2026-12-23T15:00:30+00:00",
-  "contentSha256": "b18c139cedaf8ed3b8fe6bb52975cc56cd8daebc1bec41e26963b7c9248044d7",
-  "count": 541,
+  "checkedAt": "2026-12-24T00:44:55+00:00",
+  "contentSha256": "d4ac25e36742e653db944d787099dcf104774481a801b5d1d4790014a8429e00",
+  "count": 548,
   "sources": [
     {
       "filename": "DefaultGame.ini",
-      "hash": "a46da8912ff62cddb01b4dbfe674f0d58631057516f67470a30434dc9c9ff0aa",
-      "uploaded": "2026-12-23T13:59:58.463Z",
-      "records": 541
+      "hash": "5944f7cda0075222229235f64eea108e618ab580055b17ebd46b7ad27c1cd341",
+      "uploaded": "2026-12-24T00:01:34.231Z",
+      "records": 548
     }
   ],
   "replacements": [
@@ -1341,6 +1341,35 @@
         "vi": "Đánh dấu các biến thể Tinh Linh hiếm ở gần và kẻ địch sở hữu chúng, nhưng đổi lại, bạn sẽ bị lộ vị trí trên bản đồ. Bán kính báo hiệu tăng khi Lên Cấp: 25m -> 30m -> 40m -> 50m -> 60m",
         "zh-hans": "标记附近稀有精灵变体，包括带有变体的敌人，但会暴露你的位置。升级时，侦测半径会增加：25米 -> 30米 -> 40米 -> 50米 -> 60米",
         "zh-Hant": "標記附近的稀有精靈變體，包括帶有變體的敵人，但會揭露你的位置。升級時，偵測半徑提高：25 公尺 -> 30 公尺 -> 40 公尺 -> 50 公尺 -> 60 公尺"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "1D2460FF402C8B0F850DD1ABDE7C410B",
+      "nativeCulture": "",
+      "nativeString": "Set_06",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "الطيور الغاضبة",
+        "en": "Angry Birds",
+        "de": "Angry Birds",
+        "es": "Angry Birds",
+        "es-419": "Angry Birds",
+        "fr": "Angry Birds",
+        "id": "Angry Birds",
+        "it": "Angry Birds",
+        "ja": "アングリーバード",
+        "ko": "앵그리버드",
+        "pl": "Angry Birds",
+        "pt-BR": "Angry Birds",
+        "ru": "Angry Birds",
+        "th": "Angry Birds",
+        "tr": "Angry Birds",
+        "vi": "Angry Birds",
+        "zh-Hans": "愤怒的小鸟",
+        "zh-Hant": "憤怒鳥"
       }
     },
     {
@@ -2826,6 +2855,35 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "405107FB4F3067A11D4384AE2590FA27",
+      "nativeCulture": "",
+      "nativeString": "Shotgun: Pump-Action. Deals high damage and shoots two rounds at a time. Limited magazine size.",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "شوزن بسحّاب يلحق ضررًا كبيرًا ويطلق طلقتين في المرة الواحدة. يُلحِق ضررًا أكبر في أثناء الوجود في الهواء.",
+        "en": "Pump-Action Shotgun that deals high damage and shoots two rounds at a time. Deals increased damage while in the air.",
+        "de": "Pumpaction-Schrotflinte, die hohen Schaden verursacht und zwei Patronen auf einmal verschießt. Verursacht mehr Schaden in der Luft.",
+        "es": "Escopeta de corredera que inflige mucho daño y dispara dos proyectiles a la vez. Inflige más daño mientras estás en el aire.",
+        "es-419": "Escopeta de corredera que inflige mucho daño y dispara dos cartuchos a la vez. Inflige más daño mientras estás en el aire.",
+        "fr": "Fusil à pompe coup par coup qui inflige des dégâts élevés et tire deux cartouches à la fois. Dégâts accrus lorsque vous êtes dans les airs.",
+        "id": "Senapan Gentel Aksi Pompa yang menimbulkan damage tinggi dan menembakkan dua peluru sekaligus. Menimbulkan peningkatan damage saat di udara.",
+        "it": "Fucile pesante a pompa che infligge danni elevati e spara due proiettili per volta. Infligge danni aumentati mentre sei in aria.",
+        "ja": "ダメージが高く、一度に2発の弾を発射する、ポンプアクションショットガン。空中にいる間に与えるダメージが増加する。",
+        "ko": "큰 피해를 주며 한 번에 두 발을 발사하는 펌프 액션 산탄총입니다. 공중에서 더 큰 피해를 줍니다.",
+        "pl": "Strzelba pompka, która zadaje duże obrażenia i wystrzeliwuje po dwa pociski naraz. Zadaje zwiększone obrażenia w powietrzu.",
+        "pt-BR": "Espingarda de Ação por Pressão que causa dano elevado e dispara dois projéteis por vez. Causa dano aumentado enquanto estiver no ar.",
+        "ru": "Помповый дробовик. Наносит большой урон и стреляет двумя патронами за раз. Наносит больше урона в воздухе.",
+        "th": "ปืนลูกซองปั๊มแอคชั่นที่สร้างความเสียหายรุนแรงและยิงกระสุนออกไปพร้อมกันสองนัด สร้างความเสียหายเพิ่มขึ้นขณะอยู่กลางอากาศ",
+        "tr": "Yüksek hasar veren ve tek seferde iki mermi ateşleyen Klasik Pompalı Tüfek. Havadayken daha fazla hasar verir.",
+        "vi": "Shotgun Lên Đạn Kiểu Bơm gây sát thương cao và bắn hai viên một lúc. Gây sát thương nhiều hơn khi ở trên không.",
+        "zh-Hans": "泵动式霰弹枪，可造成高额伤害且每次可射出两发。在空中时造成更高伤害。",
+        "zh-Hant": "泵動式霰彈槍，能造成高傷害，且一次可發射兩發子彈。在空中時，造成的傷害提升。"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "4118FF7A429189880F10C4ABCA06BC60",
       "nativeCulture": "",
       "nativeString": "Shredder Bundle",
@@ -3002,6 +3060,35 @@
         "vi": "Đại Cao Thủ Kình Địch 5",
         "zh-hans": "对决宗师5",
         "zh-Hant": "宿敵對決宗師 5"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "44A7E9224AD6D50AB908AB8D9DA5FD7A",
+      "nativeCulture": "",
+      "nativeString": "Shotgun: Pump-Action. Deals high damage and shoots two rounds at a time. Limited magazine size.",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "شوزن بسحّاب يلحق ضررًا كبيرًا ويطلق طلقتين في المرة الواحدة. يُلحِق ضررًا أكبر في أثناء الوجود في الهواء.",
+        "en": "Pump-Action Shotgun that deals high damage and shoots two rounds at a time. Deals increased damage while in the air.",
+        "de": "Pumpaction-Schrotflinte, die viel Schaden verursacht und zwei Patronen auf einmal verschießt. Verursacht erhöhten Schaden, während man in der Luft ist.",
+        "es": "Escopeta de corredera que inflige mucho daño y dispara dos proyectiles al mismo tiempo. Inflige más daño mientras estás en el aire.",
+        "es-419": "Escopeta de corredera que inflige mucho daño y dispara dos cartuchos a la vez. Inflige más daño mientras estás en el aire.",
+        "fr": "Fusil à pompe coup par coup qui inflige des dégâts élevés et tire deux cartouches à la fois. Dégâts accrus lorsque vous êtes dans les airs.",
+        "id": "Senapan Gentel Aksi Pompa yang menimbulkan damage tinggi dan menembakkan dua peluru sekaligus. Menimbulkan peningkatan damage saat di udara.",
+        "it": "Fucile pesante a pompa che infligge danni elevati e spara due proiettili per volta. Infligge danni aumentati mentre sei in aria.",
+        "ja": "ダメージが高く、一度に2発の弾を発射する、ポンプアクションショットガン。空中にいる間に与えるダメージが増加する。",
+        "ko": "큰 피해를 주며 한 번에 두 발을 발사하는 펌프 액션 산탄총입니다. 공중에서 더 큰 피해를 줍니다.",
+        "pl": "Strzelba pompka, która zadaje duże obrażenia i wystrzeliwuje po dwa pociski naraz. Zadaje zwiększone obrażenia w powietrzu.",
+        "pt-BR": "Espingarda de Ação por Pressão que causa dano elevado e dispara dois projéteis por vez. Causa dano aumentado enquanto estiver no ar.",
+        "ru": "Помповый дробовик: наносит большой урон и стреляет двумя патронами за раз. Наносит больше урона в воздухе.",
+        "th": "ปืนลูกซองระบบปั๊มแอคชั่นที่สร้างความเสียหายรุนแรงและยิงกระสุนออกไปพร้อมกันสองนัด สร้างความเสียหายเพิ่มขึ้นขณะอยู่กลางอากาศ",
+        "tr": "Yüksek hasar veren ve tek seferde iki mermi ateşleyen Klasik Pompalı Tüfek. Havadayken daha fazla hasar verir.",
+        "vi": "Shotgun Lên Đạn Kiểu Bơm gây sát thương cao và bắn hai viên một lúc. Gây sát thương nhiều hơn khi đang ở trên không.",
+        "zh-Hans": "泵动式霰弹枪，可造成高伤害，每次能射出两发。在空中时能造成更高伤害。",
+        "zh-Hant": "泵動式霰彈槍，能造成高傷害，且一次可射出兩發子彈。在空中時，造成的傷害提升。"
       }
     },
     {
@@ -5300,6 +5387,35 @@
         "vi": "Chiri - Oải Hương",
         "zh-Hans": "啦啦队 - 薰衣草",
         "zh-Hant": "歡歡 - 薰衣草紫"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "738176B64DAFA74E68054FA4D2CCD5F4",
+      "nativeCulture": "",
+      "nativeString": "Shotgun: Pump-Action. Deals high damage and shoots two rounds at a time. Limited magazine size.",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "شوزن بسحّاب يلحق ضررًا كبيرًا ويطلق طلقتين في المرة الواحدة. يُلحِق ضررًا أكبر في أثناء الوجود في الهواء.",
+        "en": "Pump-Action Shotgun that deals high damage and shoots two rounds at a time. Deals increased damage while in the air.",
+        "de": "Pumpaction-Schrotflinte, die viel Schaden verursacht und zwei Patronen auf einmal verschießt. Verursacht in der Luft mehr Schaden.",
+        "es": "Escopeta de corredera. Inflige mucho daño y dispara dos balas al mismo tiempo. Inflige más daño mientras estás en el aire.",
+        "es-419": "Escopeta de corredera que inflige mucho daño y dispara dos cartuchos a la vez. Inflige más daño mientras estás en el aire.",
+        "fr": "Fusil à pompe coup par coup qui inflige des dégâts élevés et tire deux cartouches à la fois. Dégâts accrus lorsque vous êtes dans les airs.",
+        "id": "Senapan Gentel Aksi Pompa yang menimbulkan damage tinggi dan menembakkan dua peluru sekaligus. Menimbulkan peningkatan damage saat di udara.",
+        "it": "Fucile pesante a pompa che infligge danni elevati e spara due proiettili per volta. Infligge danni aumentati mentre sei in aria.",
+        "ja": "ダメージが高く、一度に2発の弾を発射する、ポンプアクションショットガン。空中にいる間に与えるダメージが増加する。",
+        "ko": "큰 피해를 주며 한 번에 두 발을 발사하는 펌프 액션 산탄총입니다. 공중에서 더 큰 피해를 줍니다.",
+        "pl": "Strzelba pompka, która zadaje duże obrażenia i wystrzeliwuje po dwa pociski naraz. Zadaje zwiększone obrażenia w powietrzu.",
+        "pt-BR": "Espingarda de Ação por Pressão que causa dano elevado e dispara dois projéteis por vez. Causa dano aumentado enquanto estiver no ar.",
+        "ru": "Помповый дробовик: наносит большой урон и стреляет двумя патронами за раз. Наносит больше урона в воздухе.",
+        "th": "ปืนลูกซองปั๊มแอ็กชันที่สร้างความเสียหายรุนแรงและยิงกระสุนสองนัดพร้อมกัน ทำความเสียหายเพิ่มขึ้นขณะอยู่กลางอากาศ",
+        "tr": "Yüksek hasar veren ve tek seferde iki mermi ateşleyen Klasik Pompalı Tüfek. Havadayken daha fazla hasar verir.",
+        "vi": "Shotgun Lên Đạn Kiểu Bơm gây sát thương cao và bắn hai viên mỗi phát bắn. Gây sát thương tăng thêm khi ở trên không.",
+        "zh-Hans": "泵动式霰弹枪，可造成高伤害，每次射出两发子弹。在空中时造成更高伤害。",
+        "zh-Hant": "泵動式霰彈槍，能造成大量傷害，且一次可射出兩發子彈。在空中時造成的傷害提升。"
       }
     },
     {
@@ -9267,6 +9383,35 @@
       "sourceFile": "DefaultGame.ini",
       "category": "Game",
       "namespace": "",
+      "key": "C666F1564E2DEEC951F5D791B0390539",
+      "nativeCulture": "",
+      "nativeString": "Shotgun: Pump-Action. Deals high damage and shoots two rounds at a time. Limited magazine size.",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "شوزن بسحّاب يلحق ضررًا كبيرًا ويطلق طلقتين في المرة الواحدة. يُلحق ضررًا أكبر في أثناء الوجود في الهواء.",
+        "en": "Pump-Action Shotgun that deals high damage and shoots two rounds at a time. Deals increased damage while in the air.",
+        "de": "Pumpaction-Schrotflinte, die hohen Schaden verursacht und zwei Patronen auf einmal verschießt. Verursacht mehr Schaden in der Luft.",
+        "es": "Escopeta de corredera que inflige mucho daño y dispara dos balas a la vez. Inflige más daño mientras estás en el aire.",
+        "es-419": "Escopeta de corredera que inflige mucho daño y dispara dos cartuchos a la vez. Inflige más daño mientras estás en el aire.",
+        "fr": "Fusil à pompe coup par coup qui inflige des dégâts élevés et tire deux cartouches à la fois. Dégâts accrus lorsque vous êtes dans les airs.",
+        "id": "Senapan Gentel Aksi Pompa yang menimbulkan damage tinggi dan menembakkan dua peluru sekaligus. Menimbulkan peningkatan damage saat di udara.",
+        "it": "Fucile pesante a pompa che infligge danni elevati e spara due proiettili per volta. Infligge danni aumentati mentre sei in aria.",
+        "ja": "ダメージが高く、一度に2発の弾を発射する、ポンプアクションショットガン。空中にいる間に与えるダメージが増加する。",
+        "ko": "큰 피해를 주며 한 번에 두 발을 발사하는 펌프 액션 산탄총입니다. 공중에서 더 큰 피해를 줍니다.",
+        "pl": "Strzelba pompka, która zadaje duże obrażenia i wystrzeliwuje po dwa pociski naraz. Zadaje zwiększone obrażenia w powietrzu.",
+        "pt-BR": "Espingarda de Ação por Pressão que causa dano elevado e dispara dois projéteis por vez. Causa dano aumentado enquanto estiver no ar.",
+        "ru": "Помповый дробовик: наносит большой урон и стреляет двумя патронами за раз. Наносит больше урона в воздухе.",
+        "th": "ปืนลูกซองปั๊มแอ็กชัน สร้างความเสียหายรุนแรงและยิงกระสุนออกไปพร้อมกันสองนัด สร้างความเสียหายเพิ่มขึ้นขณะอยู่กลางอากาศ",
+        "tr": "Yüksek hasar veren ve tek seferde iki mermi ateşleyen Klasik Pompalı Tüfek. Havadayken daha fazla hasar verir.",
+        "vi": "Shotgun Lên Đạn Kiểu Bơm gây sát thương cao và bắn hai viên một lúc. Gây sát thương tăng thêm khi ở trên không.",
+        "zh-Hans": "泵动式霰弹枪，可造成高额伤害，每次发射两发。在空中时能造成更高伤害。",
+        "zh-Hant": "泵動式霰彈槍。可造成大量傷害，且一次可射出兩發子彈。在空中時，造成的傷害會提升。"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
       "key": "C786413F4F849D638826DC8E4D2D9AE3",
       "nativeCulture": "",
       "nativeString": "Blank",
@@ -10527,6 +10672,35 @@
         "vi": "Cúi Chào",
         "zh-Hans": "鞠躬",
         "zh-Hant": "鞠躬"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "E3D74AC14560B68BFF23589972213EF0",
+      "nativeCulture": "",
+      "nativeString": "Shotgun: Pump-Action. Deals high damage and shoots two rounds at a time. Limited magazine size.",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "شوزن بسحّاب يلحق ضررًا كبيرًا ويطلق طلقتين في المرة الواحدة. يُلحِق ضررًا أكبر في أثناء الوجود في الهواء.",
+        "en": "Pump-Action Shotgun that deals high damage and shoots two rounds at a time. Deals increased damage while in the air.",
+        "de": "Pumpaction-Schrotflinte, die hohen Schaden verursacht und zwei Patronen auf einmal verschießt. Verursacht mehr Schaden in der Luft.",
+        "es": "Escopeta de corredera que inflige mucho daño y dispara dos balas a la vez. Inflige más daño mientras estás en el aire.",
+        "es-419": "Escopeta de corredera que inflige mucho daño y dispara dos cartuchos a la vez. Inflige más daño mientras estás en el aire.",
+        "fr": "Fusil à pompe coup par coup qui inflige des dégâts élevés et tire deux cartouches à la fois. Dégâts accrus lorsque vous êtes dans les airs.",
+        "id": "Senapan Gentel Aksi Pompa yang menimbulkan damage tinggi dan menembakkan dua peluru sekaligus. Menimbulkan peningkatan damage saat di udara.",
+        "it": "Fucile pesante a pompa che infligge danni elevati e spara due proiettili per volta. Infligge danni aumentati mentre sei in aria.",
+        "ja": "ダメージが高く、一度に2発の弾を発射する、ポンプアクションショットガン。空中にいる間に与えるダメージが増加する。",
+        "ko": "큰 피해를 주며 한 번에 두 발을 발사하는 펌프 액션 산탄총입니다. 공중에서 더 큰 피해를 줍니다.",
+        "pl": "Strzelba pompka, która zadaje duże obrażenia i wystrzeliwuje po dwa pociski naraz. Zadaje zwiększone obrażenia w powietrzu.",
+        "pt-BR": "Espingarda de Ação por Pressão que causa dano elevado e dispara dois projéteis por vez. Causa dano aumentado enquanto estiver no ar.",
+        "ru": "Помповый дробовик: наносит большой урон и стреляет двумя патронами за раз. Наносит больше урона в воздухе.",
+        "th": "ปืนลูกซองปั๊มแอคชั่นที่สร้างความเสียหายรุนแรงและยิงกระสุนออกไปพร้อมกันสองนัด สร้างความเสียหายเพิ่มขึ้นขณะอยู่กลางอากาศ",
+        "tr": "Yüksek hasar veren ve tek seferde iki mermi ateşleyen Klasik Pompalı Tüfek. Havadayken daha fazla hasar verir.",
+        "vi": "Shotgun Lên Đạn Kiểu Bơm gây sát thương cao và bắn hai viên một lúc. Gây sát thương tăng thêm khi ở trên không.",
+        "zh-Hans": "泵动式霰弹枪，可造成高伤害，每次射出两发子弹。在空中时造成更高伤害。",
+        "zh-Hant": "泵動式霰彈槍。可造成大量傷害，且一次可射出兩發子彈。在空中時造成的傷害提升。"
       }
     },
     {
@@ -11854,6 +12028,35 @@
         "vi": "Snowbud - Trắng Băng Tuyết",
         "zh-Hans": "雪芽 - 冰雪白",
         "zh-Hant": "雪芽 - 冰白"
+      }
+    },
+    {
+      "sourceFile": "DefaultGame.ini",
+      "category": "Game",
+      "namespace": "",
+      "key": "FA7EB8234C59E7ADD2895C94C52ACF54",
+      "nativeCulture": "",
+      "nativeString": "Thunder Shotgun that grants low gravity when equipped",
+      "isMinimalPatch": false,
+      "localizedStrings": {
+        "ar": "شوزِن الرعد يمنح جاذبية منخفضة عند التجهيز ويُلحِق ضررًا أكبر في أثناء الوجود في الهواء.",
+        "en": "Thunder Shotgun that grants low gravity when equipped. Deals increased damage while in the air.",
+        "de": "Thunder-Schrotflinte, die niedrige Schwerkraft gewährt, wenn sie ausgerüstet ist, und die in der Luft mehr Schaden verursacht.",
+        "es": "Escopeta atronadora que otorga gravedad baja al equiparla. Inflige más daño mientras estás en el aire.",
+        "es-419": "Escopeta de trueno que otorga gravedad baja cuando está equipada. Inflige más daño mientras estás en el aire.",
+        "fr": "Un fusil à pompe grondeur qui confère un effet de gravité faible lorsqu'il est équipé et inflige des dégâts accrus lorsque vous êtes dans les airs.",
+        "id": "Senapan Gentel Guntur yang memberikan efek gravitasi rendah saat dipasang. Menimbulkan peningkatan damage saat di udara.",
+        "it": "Fucile pesante del tuono che garantisce gravità ridotta quando equipaggiato. Infligge danni aumentati mentre sei in aria.",
+        "ja": "装備すると低重力効果が付与されるサンダーショットガン。空中にいる間に与えるダメージが増加する。",
+        "ko": "장착 시 저중력 효과를 부여하는 천둥 산탄총으로, 공중에서 더 큰 피해를 줍니다.",
+        "pl": "Strzelba Grom, która po wyposażeniu zapewnia niską grawitację. Zadaje zwiększone obrażenia w powietrzu.",
+        "pt-BR": "Espingarda Trovão que concede baixa gravidade quando equipada. Causa mais dano enquanto estiver no ar.",
+        "ru": "Дробовик «Гром» снижает гравитацию, пока он у вас в руках. Наносит больше урона в воздухе.",
+        "th": "ปืนลูกซองธันเดอร์ที่จะมอบสถานะแรงโน้มถ่วงต่ำเมื่อติดตั้ง สร้างความเสียหายเพิ่มขึ้นขณะอยู่กลางอากาศ",
+        "tr": "Kuşanıldığında düşük yerçekimi sağlayan Yıldırım Pompalı Tüfeği, havadayken daha fazla hasar verir.",
+        "vi": "Shotgun Sấm Sét giảm trọng lực khi trang bị và gây thêm sát thương khi đang ở trên không.",
+        "zh-Hans": "雷霆霰弹枪，装备时提供低重力，在空中造成更高伤害。",
+        "zh-Hant": "雷霆霰彈槍：裝備時會賦予低重力效果。在空中時，造成的傷害提高。"
       }
     },
     {
